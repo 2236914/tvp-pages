@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TVP Pages Home</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --surface: #ffffff;
+      --text: #1f2a30;
+      --muted: #58656b;
+      --accent: #0f766e;
+      --accent-2: #f59e0b;
+      --border: #e5ddd2;
+      --shadow: 0 10px 24px rgba(31, 42, 48, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 8% 5%, rgba(245, 158, 11, 0.18), transparent 35%),
+        radial-gradient(circle at 92% 0%, rgba(15, 118, 110, 0.16), transparent 40%),
+        var(--bg);
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+    }
+
+    main {
+      width: min(900px, 100%);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 32px 24px 24px;
+      background: linear-gradient(130deg, rgba(15, 118, 110, 0.08), rgba(245, 158, 11, 0.08));
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      letter-spacing: 0.01em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+      line-height: 1.6;
+    }
+
+    .pages {
+      list-style: none;
+      margin: 0;
+      padding: 20px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .pages a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      background: #fff;
+    }
+
+    .pages a:hover,
+    .pages a:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(15, 118, 110, 0.35);
+      box-shadow: 0 10px 18px rgba(15, 118, 110, 0.12);
+      outline: none;
+    }
+
+    .title {
+      margin: 0 0 4px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .path {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      word-break: break-word;
+    }
+
+    .footer {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 24px 18px 18px;
+      }
+
+      .pages {
+        padding: 16px;
+      }
+
+      .footer {
+        padding: 0 16px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>TVP Pages</h1>
+      <p>Use this home page to quickly navigate between the available wireframes and service pages.</p>
+    </section>
+
+    <ul class="pages">
+      <li>
+        <a href="DTG_Wireframe_V4.html">
+          <p class="title">DTG Wireframe V4</p>
+          <p class="path">DTG_Wireframe_V4.html</p>
+        </a>
+      </li>
+      <li>
+        <a href="dtg-service-page-v4.html">
+          <p class="title">DTG Service Page V4</p>
+          <p class="path">dtg-service-page-v4.html</p>
+        </a>
+      </li>
+      <li>
+        <a href="Embroidery_Wireframe_V4.html">
+          <p class="title">Embroidery Wireframe V4</p>
+          <p class="path">Embroidery_Wireframe_V4.html</p>
+        </a>
+      </li>
+      <li>
+        <a href="embroidery-service-page-v4.html">
+          <p class="title">Embroidery Service Page V4</p>
+          <p class="path">embroidery-service-page-v4.html</p>
+        </a>
+      </li>
+    </ul>
+
+    <p class="footer">Tip: keep this file as your start page while reviewing designs.</p>
+  </main>
+</body>
+</html>

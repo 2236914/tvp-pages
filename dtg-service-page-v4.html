@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DTG Printing Services | Direct to Garment Printing | Tee Vision Printing</title>
+  <meta name="description" content="Direct to garment printing for full-color custom apparel. No color limits. No screen setup. Perfect for detailed artwork, photo prints, and orders of any size. Free quote from Tee Vision Printing.">
+  <link rel="canonical" href="https://teevisionprinting.com/services/direct-to-garment-printing">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --y:#F5C800;--y-g:rgba(245,200,0,0.12);
+      --dk:#0E0E0E;--dk2:#151515;--dk3:#1E1E1E;
+      --wh:#FFFFFF;--off:#FAF9F6;--warm:#F3F1EC;--sand:#E8E5DE;
+      --tx:#1A1A1A;--tx2:#555;--tx3:#999;--teal:#1A7A7A;
+      --fh:'Syne',sans-serif;--fb:'Instrument Sans',sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--fb);color:var(--tx);line-height:1.65;background:var(--wh);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .inner{max-width:1200px;margin:0 auto;padding:0 28px}
+    .label{font-family:var(--fh);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+    .label-y{color:var(--y)}.label-t{color:var(--teal)}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+
+    .btn-y{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:var(--dk);font-family:var(--fh);font-weight:700;font-size:15px;padding:16px 32px;border-radius:100px;border:none;cursor:pointer;transition:all .2s}
+    .btn-y:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(245,200,0,0.3)}
+    .btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#aaa;font-family:var(--fh);font-weight:600;font-size:15px;padding:16px 32px;border-radius:100px;border:1px solid rgba(255,255,255,0.12);transition:all .2s}
+    .btn-ghost:hover{border-color:rgba(255,255,255,0.3);color:#fff}
+    .btn-dk{display:inline-flex;align-items:center;gap:8px;background:var(--dk);color:var(--wh);font-family:var(--fh);font-weight:700;font-size:15px;padding:16px 32px;border-radius:100px;transition:transform .2s}
+    .btn-dk:hover{transform:translateY(-2px)}
+
+    /* ═══ 1. HERO ═══ */
+    .hero{background:var(--dk);color:var(--wh);min-height:90vh;display:flex;flex-direction:column;justify-content:center;padding:80px 0 0;position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;top:0;right:0;width:45%;height:100%;background:linear-gradient(135deg,rgba(245,200,0,0.06) 0%,transparent 60%);pointer-events:none}
+    .hero-content{position:relative;z-index:2}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(245,200,0,0.08);border:1px solid rgba(245,200,0,0.15);padding:6px 16px;border-radius:100px;font-family:var(--fh);font-size:12px;font-weight:600;color:var(--y);margin-bottom:28px}
+    .hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--y);animation:pulse 2s infinite}
+    .hero h1{font-family:var(--fh);font-size:clamp(40px,7vw,80px);font-weight:800;line-height:1.0;letter-spacing:-2px;margin-bottom:24px}
+    .hero h1 .line2{color:var(--y);display:block}
+    .hero-sub{font-size:18px;color:#888;max-width:520px;margin-bottom:36px;line-height:1.7}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,0.06);margin-top:auto}
+    .h-stat{flex:1;padding:24px 0;text-align:center;border-right:1px solid rgba(255,255,255,0.06)}
+    .h-stat:last-child{border-right:none}
+    .h-stat-val{font-family:var(--fh);font-size:clamp(16px,2.5vw,22px);font-weight:800;color:var(--y)}
+    .h-stat-lbl{font-size:11px;color:#555;letter-spacing:1px;text-transform:uppercase;margin-top:2px}
+
+    /* ═══ 2. FEATURED DTG PRINTS ═══ */
+    .featured{background:var(--dk);padding:0 0 80px;color:var(--wh)}
+    .feat-header{display:flex;justify-content:space-between;align-items:flex-end;padding:60px 0 32px;flex-wrap:wrap;gap:16px}
+    .feat-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,32px);font-weight:800}
+    .feat-header a{font-family:var(--fh);font-size:13px;font-weight:600;color:var(--y)}
+    .feat-scroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;-webkit-overflow-scrolling:touch}
+    .feat-scroll::-webkit-scrollbar{height:3px}
+    .feat-scroll::-webkit-scrollbar-thumb{background:rgba(245,200,0,0.3);border-radius:2px}
+    .f-card{flex:0 0 280px;scroll-snap-align:start;border-radius:16px;overflow:hidden;position:relative;background:var(--dk2);border:1px solid rgba(255,255,255,0.06);transition:transform .3s;cursor:pointer}
+    .f-card:hover{transform:translateY(-4px)}
+    .f-card-img{aspect-ratio:4/5;background:var(--dk3);display:flex;align-items:center;justify-content:center;font-size:12px;color:#444;text-align:center;padding:16px}
+    .f-card-overlay{position:absolute;bottom:0;left:0;right:0;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,0.85))}
+    .f-card-overlay span{font-family:var(--fh);font-size:14px;font-weight:600;color:var(--wh)}
+
+    /* ═══ 3. WHY DTG + WHAT IS DTG (MERGED) ═══ */
+    .why-dtg{background:var(--off);padding:100px 0}
+    .why-top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-bottom:64px}
+    .why-left h2{font-family:var(--fh);font-size:clamp(28px,3.5vw,42px);font-weight:800;line-height:1.1;margin-bottom:16px}
+    .why-left>p{font-size:16px;color:var(--tx2);line-height:1.8}
+    .why-feats{display:flex;flex-direction:column;gap:0}
+    .why-feat{display:flex;gap:20px;align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--sand)}
+    .why-feat:last-child{border-bottom:none}
+    .why-num{font-family:var(--fh);font-size:48px;font-weight:800;color:var(--y);line-height:1;flex-shrink:0;width:64px}
+    .why-feat h3{font-family:var(--fh);font-size:16px;font-weight:700;margin-bottom:4px}
+    .why-feat p{font-size:14px;color:var(--tx2);line-height:1.6}
+    /* (merged sections — no inset blocks needed) */
+
+    /* ═══ 4. DIMENSIONS ═══ */
+    .dimensions{background:var(--wh);padding:80px 0}
+    .dim-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .dim-text h2{font-family:var(--fh);font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:16px}
+    .dim-text p{font-size:16px;color:var(--tx2);line-height:1.7;margin-bottom:20px}
+    .dim-specs{display:flex;gap:12px;flex-wrap:wrap}
+    .dim-spec{background:var(--warm);border-radius:12px;padding:16px 20px;flex:1;min-width:140px}
+    .dim-spec strong{font-family:var(--fh);font-size:22px;font-weight:800;color:var(--dk);display:block}
+    .dim-spec span{font-size:13px;color:var(--tx2)}
+    .dim-images{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .dim-img{aspect-ratio:3/4;border-radius:12px;background:var(--warm);display:flex;align-items:center;justify-content:center;font-size:12px;color:#aaa;text-align:center;padding:12px;border:1px solid var(--sand)}
+
+    /* ═══ 5. HOW IT WORKS ═══ */
+    .process{background:var(--off);padding:100px 0}
+    .process-header{text-align:center;max-width:600px;margin:0 auto 60px}
+    .process-header h2{font-family:var(--fh);font-size:clamp(26px,3vw,36px);font-weight:800;margin:12px 0}
+    .process-header p{font-size:16px;color:var(--tx2)}
+    .process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+    .process-steps::before{content:'';position:absolute;top:48px;left:80px;right:80px;height:2px;background:var(--sand);z-index:0}
+    .p-step{text-align:center;position:relative;z-index:1;padding:0 8px}
+    .p-circle{width:96px;height:96px;border-radius:50%;background:var(--y);color:var(--dk);font-family:var(--fh);font-size:36px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;border:6px solid var(--off);box-shadow:0 4px 20px rgba(245,200,0,0.15)}
+    .p-step h3{font-family:var(--fh);font-size:15px;font-weight:700;margin-bottom:6px}
+    .p-step p{font-size:13px;color:var(--tx2);line-height:1.6}
+
+    /* ═══ 6. CORPORATE + VIBRANT (MERGED) ═══ */
+    .corp-vibrant{background:var(--wh);padding:100px 0}
+    .cv-top{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:64px}
+    .cv-text h2{font-family:var(--fh);font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:14px}
+    .cv-text>p{font-size:16px;color:var(--tx2);line-height:1.7;margin-bottom:20px}
+    .cv-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+    .cv-tag{background:var(--y-g);border:1px solid rgba(245,200,0,0.2);font-family:var(--fh);font-size:12px;font-weight:600;color:var(--dk);padding:6px 14px;border-radius:100px}
+    .cv-img{aspect-ratio:4/3;border-radius:16px;background:var(--warm);display:flex;align-items:center;justify-content:center;font-size:12px;color:#aaa;border:1px solid var(--sand)}
+    /* (vibrant merged into corp section) */
+
+    /* ═══ 7. PRODUCTS ═══ */
+    .products{background:var(--off);padding:100px 0}
+    .prod-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;flex-wrap:wrap;gap:16px}
+    .prod-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,32px);font-weight:800}
+    .prod-header a{font-family:var(--fh);font-size:13px;font-weight:700;color:var(--teal)}
+    .prod-scroll{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+    .prod-scroll::-webkit-scrollbar{height:3px}
+    .prod-scroll::-webkit-scrollbar-thumb{background:var(--sand);border-radius:2px}
+    .p-card{flex:0 0 240px;scroll-snap-align:start;border-radius:16px;overflow:hidden;background:var(--wh);border:1px solid var(--sand);transition:transform .2s}
+    .p-card:hover{transform:translateY(-4px)}
+    .p-card-img{aspect-ratio:1;background:var(--warm);display:flex;align-items:center;justify-content:center;font-size:11px;color:#bbb}
+    .p-card-body{padding:16px}
+    .p-badge{display:inline-block;background:var(--y);color:var(--dk);font-family:var(--fh);font-size:10px;font-weight:700;padding:3px 10px;border-radius:100px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+    .p-card-body h3{font-family:var(--fh);font-size:14px;font-weight:700;margin-bottom:4px}
+    .p-card-body .price{font-size:13px;color:var(--tx2)}
+    .p-card-body .price strong{color:var(--dk);font-weight:700}
+
+    /* ═══ 8. NATIONWIDE + NEAR ME (MERGED) ═══ */
+    .nationwide{background:var(--y);padding:64px 0;position:relative;overflow:hidden}
+    .nationwide::before{content:'';position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;background:rgba(0,0,0,0.04);pointer-events:none}
+    .nation-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+    .nation-text h2{font-family:var(--fh);font-size:clamp(22px,3vw,30px);font-weight:800;color:var(--dk);margin-bottom:10px}
+    .nation-text>p{font-size:16px;color:rgba(0,0,0,0.55);margin-bottom:20px}
+    .near-benefits{list-style:none;padding:0;margin-bottom:24px}
+    .near-benefits li{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:14px;color:rgba(0,0,0,0.7)}
+    .near-benefits li .nb{width:8px;height:8px;border-radius:50%;background:var(--dk);flex-shrink:0}
+    .nation-img{aspect-ratio:16/9;border-radius:16px;background:rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.25);border:1px solid rgba(0,0,0,0.08)}
+
+    /* ═══ 9. ARTWORK HELP ═══ */
+    .artwork{background:var(--dk);color:var(--wh);padding:100px 0}
+    .art-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:center}
+    .art-grid h2{font-family:var(--fh);font-size:clamp(26px,3vw,36px);font-weight:800;margin-bottom:16px}
+    .art-grid>div>p{font-size:17px;color:#888;line-height:1.8;margin-bottom:28px}
+    .art-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin-bottom:32px}
+    .art-chk{display:flex;align-items:center;gap:8px;font-size:13px;color:#bbb;font-family:var(--fb);font-weight:500}
+    .art-chk .ac{color:var(--y);font-weight:700}
+    .art-visual{position:relative}
+    .art-box{border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#555;text-align:center;padding:20px}
+    .art-before{width:65%;aspect-ratio:4/3;background:#1a1a1a;border:1px dashed rgba(255,255,255,0.1)}
+    .art-after{width:70%;aspect-ratio:4/3;background:#222;border:2px solid var(--y);position:absolute;bottom:-24px;right:0}
+    .art-arrow{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--y);color:var(--dk);display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:24px;font-weight:800;z-index:2}
+
+    /* ═══ 10. DECISION + COMPARISON (MERGED) ═══ */
+    .decision{background:var(--off);padding:100px 0}
+    .dec-header{text-align:center;max-width:600px;margin:0 auto 48px}
+    .dec-header h2{font-family:var(--fh);font-size:clamp(26px,3vw,36px);font-weight:800;margin:12px 0}
+    .dec-header p{font-size:16px;color:var(--tx2)}
+    /* Quiz */
+    .quiz-box{background:var(--dk);border-radius:24px;padding:48px;margin-bottom:56px;min-height:300px;position:relative;overflow:hidden}
+    .quiz-progress{height:4px;background:rgba(255,255,255,0.06);border-radius:2px;margin-bottom:40px}
+    .quiz-bar{height:100%;background:var(--y);border-radius:2px;transition:width .4s ease}
+    .quiz-screen{display:none;animation:quizFade .4s ease}
+    .quiz-screen.active{display:block}
+    @keyframes quizFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    .quiz-q{font-family:var(--fh);font-size:clamp(22px,3vw,32px);font-weight:800;color:var(--wh);text-align:center;margin-bottom:32px;line-height:1.2}
+    .quiz-options{display:flex;flex-direction:column;gap:12px;max-width:480px;margin:0 auto}
+    .quiz-opt{
+      background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);
+      color:#ccc;font-family:var(--fb);font-size:16px;font-weight:600;
+      padding:18px 24px;border-radius:14px;cursor:pointer;text-align:left;
+      transition:all .2s;display:block;width:100%;
+    }
+    .quiz-opt:hover{background:rgba(245,200,0,0.08);border-color:var(--y);color:var(--wh);transform:translateX(4px)}
+    /* Result */
+    .quiz-result-icon{font-size:48px;text-align:center;margin-bottom:12px}
+    .quiz-result-title{font-family:var(--fb);font-size:14px;color:#888;text-align:center;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
+    .quiz-result-method{font-family:var(--fh);font-size:clamp(28px,4vw,44px);font-weight:900;color:var(--y);text-align:center;margin-bottom:12px}
+    .quiz-result-why{font-size:16px;color:#999;text-align:center;max-width:480px;margin:0 auto 28px;line-height:1.7}
+    .quiz-result-actions{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+    .quiz-restart{background:transparent;border:1px solid rgba(255,255,255,0.15);color:#888;font-family:var(--fb);font-size:14px;font-weight:600;padding:14px 24px;border-radius:100px;cursor:pointer;transition:all .2s}
+    .quiz-restart:hover{border-color:rgba(255,255,255,0.3);color:#ccc}
+    /* Comparison cards inline below panels */
+    .cmp-label{text-align:center;margin-bottom:24px}
+    .cmp-label h3{font-family:var(--fh);font-size:20px;font-weight:800}
+    .cmp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .cmp-c{border-radius:20px;padding:28px 22px;border:1px solid var(--sand);background:var(--wh)}
+    .cmp-c.active{background:var(--dk);color:var(--wh);border:2px solid var(--y)}
+    .cmp-c h4{font-family:var(--fh);font-size:16px;font-weight:800;margin-bottom:4px}
+    .cmp-c.active h4{color:var(--y)}
+    .cmp-c .cmp-sub{font-size:11px;color:var(--tx3);margin-bottom:14px;display:block}
+    .cmp-c.active .cmp-sub{color:#666}
+    .cmp-c dl{margin:0}
+    .cmp-c dt{font-family:var(--fb);font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-top:10px}
+    .cmp-c.active dt{color:#555}
+    .cmp-c dd{font-family:var(--fb);font-size:13px;font-weight:600;margin:0}
+    .cmp-c.active dd{color:#ddd}
+    .cmp-footer{text-align:center;margin-top:24px;font-size:14px;color:var(--tx2)}
+    .cmp-footer a{color:var(--teal);font-weight:600;margin:0 8px}
+
+    /* ═══ 11. PRICING ═══ */
+    .pricing{background:var(--wh);padding:100px 0}
+    .price-header{max-width:600px;margin-bottom:48px}
+    .price-header h2{font-family:var(--fh);font-size:clamp(26px,3vw,36px);font-weight:800;margin:12px 0}
+    .price-header p{font-size:16px;color:var(--tx2)}
+    .price-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+    .tier{border:1px solid var(--sand);border-radius:20px;padding:32px 24px;text-align:center;transition:transform .2s}
+    .tier:hover{transform:translateY(-3px)}
+    .tier.pop{border:2px solid var(--y);position:relative}
+    .tier.pop::before{content:'SWEET SPOT';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--y);color:var(--dk);font-family:var(--fh);font-size:10px;font-weight:700;padding:4px 16px;border-radius:100px;letter-spacing:1px}
+    .tier h3{font-family:var(--fh);font-size:15px;font-weight:700;margin-bottom:4px}
+    .tier .qty{font-size:13px;color:var(--tx3);margin-bottom:16px}
+    .tier .t-price{font-family:var(--fh);font-size:28px;font-weight:800;margin-bottom:4px}
+    .tier .t-per{font-size:13px;color:var(--tx3);margin-bottom:16px}
+    .tier .t-desc{font-size:13px;color:var(--tx2);line-height:1.6}
+    .price-note{font-size:14px;color:var(--tx3);line-height:1.7;margin-bottom:24px}
+
+    /* ═══ 12. FAQ ═══ */
+    .faq{background:var(--off);padding:100px 0}
+    .faq-layout{display:grid;grid-template-columns:280px 1fr;gap:60px;align-items:start}
+    .faq-side h2{font-family:var(--fh);font-size:24px;font-weight:800;margin:8px 0}
+    .faq-side p{font-size:14px;color:var(--tx2)}
+    .fq-item{border-bottom:1px solid var(--sand)}
+    .fq-q{width:100%;background:none;border:none;padding:18px 0;font-family:var(--fh);font-size:15px;font-weight:600;color:var(--dk);text-align:left;cursor:pointer;display:flex;justify-content:space-between;gap:16px;line-height:1.4}
+    .fq-q::after{content:'+';font-size:20px;color:var(--tx3);flex-shrink:0}
+    .fq-item.open .fq-q::after{content:'\2212'}
+    .fq-a{max-height:0;overflow:hidden;transition:max-height .3s}
+    .fq-a-inner{padding:0 0 18px;font-size:15px;color:var(--tx2);line-height:1.75}
+    .fq-a-inner a{color:var(--teal);font-weight:600}
+    .fq-item.open .fq-a{max-height:350px}
+
+    /* ═══ 13. PHILLY ═══ */
+    .philly{background:var(--warm);padding:32px 0;border-top:1px solid var(--sand);border-bottom:1px solid var(--sand)}
+    .philly-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    .philly-text h3{font-family:var(--fh);font-size:15px;font-weight:700;margin-bottom:4px}
+    .philly-text p{font-size:13px;color:var(--tx2)}
+    .philly-text a{color:var(--teal);font-family:var(--fh);font-weight:700;font-size:13px}
+
+    /* ═══ 14. FINAL CTA ═══ */
+    .final-cta{background:var(--y);padding:72px 0;text-align:center;position:relative;overflow:hidden}
+    .final-cta::before{content:'';position:absolute;left:-80px;bottom:-80px;width:300px;height:300px;border-radius:50%;background:rgba(0,0,0,0.04);pointer-events:none}
+    .final-cta h2{font-family:var(--fh);font-size:clamp(28px,4vw,44px);font-weight:900;color:var(--dk);margin-bottom:12px;letter-spacing:-1px}
+    .final-cta p{font-size:16px;color:rgba(0,0,0,0.55);margin-bottom:32px}
+    .final-actions{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap}
+    .phone{font-family:var(--fh);font-size:20px;font-weight:700;color:var(--dk)}
+
+    @media(max-width:900px){
+      .why-top,.dim-grid,.cv-top,.art-grid,.vibrant-inset,.what-block,.nation-grid{grid-template-columns:1fr}
+      .dec-panels{grid-template-columns:1fr}.dec-mid{height:40px}      .process-steps{grid-template-columns:1fr 1fr;gap:24px}.process-steps::before{display:none}
+      .price-tiers,.cmp-cards{grid-template-columns:1fr}
+      .faq-layout{grid-template-columns:1fr;gap:24px}
+      .art-visual,.vi-img,.what-visual,.dim-images,.nation-img{display:none}
+    }
+    @media(max-width:600px){
+      .process-steps{grid-template-columns:1fr}
+      .art-checks,.v-checks{grid-template-columns:1fr}
+      .h-stat{padding:16px 0}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ 1. HERO ═══ -->
+<section class="hero">
+  <div class="inner hero-content">
+    <div class="hero-eyebrow"><span class="dot"></span> Direct to Garment Printing</div>
+    <h1>Print any design.<span class="line2">In every color.</span></h1>
+    <p class="hero-sub">DTG printing sprays your artwork directly onto fabric — every gradient, every detail, every color. No screens. No per-color fees. No minimums. Just your vision, exactly as you designed it.</p>
+    <div class="hero-ctas">
+      <a href="/request-a-quote" class="btn-y">Get a Free Quote →</a>
+      <a href="#decision" class="btn-ghost">Is DTG Right for Me?</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="h-stat"><div class="h-stat-val">Unlimited</div><div class="h-stat-lbl">Colors</div></div>
+    <div class="h-stat"><div class="h-stat-val">No Minimum</div><div class="h-stat-lbl">Order Qty</div></div>
+    <div class="h-stat"><div class="h-stat-val">10–14 Days</div><div class="h-stat-lbl">Turnaround</div></div>
+    <div class="h-stat"><div class="h-stat-val">Free</div><div class="h-stat-lbl">Shipping</div></div>
+    <div class="h-stat"><div class="h-stat-val">Free</div><div class="h-stat-lbl">Art Review</div></div>
+  </div>
+</section>
+
+<!-- ═══ 2. FEATURED DTG PRINTS ═══ -->
+<section class="featured">
+  <div class="inner">
+    <div class="feat-header"><h2>Featured DTG Prints</h2><a href="/past-projects">See all work →</a></div>
+    <div class="feat-scroll">
+      <div class="f-card"><div class="f-card-img">DARKO: Full-color streetwear tee</div><div class="f-card-overlay"><span>Brand Merch — 24 Tees</span></div></div>
+      <div class="f-card"><div class="f-card-img">DARKO: Photo-realistic DTG print</div><div class="f-card-overlay"><span>Photo Print — Detail Shot</span></div></div>
+      <div class="f-card"><div class="f-card-img">DARKO: Multi-color event shirts</div><div class="f-card-overlay"><span>Event Shirts — 40 Pieces</span></div></div>
+      <div class="f-card"><div class="f-card-img">DARKO: DTG on dark garment</div><div class="f-card-overlay"><span>Dark Garment — White Base</span></div></div>
+      <div class="f-card"><div class="f-card-img">DARKO: DTG tote bag print</div><div class="f-card-overlay"><span>Custom Tote Bags</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 3. WHAT IS DTG & WHY IT'S DIFFERENT (MERGED) ═══ -->
+<section class="why-dtg">
+  <div class="inner">
+    <div class="why-top">
+      <div class="why-left">
+        <span class="label label-t">What Is DTG Printing</span>
+        <h2>Your design, sprayed directly onto fabric — in every color.</h2>
+        <p>DTG — Direct to Garment — uses industrial inkjet technology to spray water-based textile inks straight into the fabric fibers. No screens to burn, no color separations, no per-color charges. The ink absorbs into the garment instead of sitting on top, creating prints that are soft, breathable, photo-realistic, and built to survive the wash.</p>
+        <p>Screen printing charges per color and needs a minimum of 12 pieces. DTG doesn't care if your design has 2 colors or 200 — the price is the same. And you can order a single shirt.</p>
+      </div>
+      <div class="why-feats">
+        <div class="why-feat"><div class="why-num">∞</div><div><h3>Unlimited Colors, Same Price</h3><p>Gradients, photos, complex artwork — every color in your design prints at one flat rate. No per-color upcharge.</p></div></div>
+        <div class="why-feat"><div class="why-num">0</div><div><h3>Zero Setup, Zero Waste</h3><p>No screens, no plates, no color seps. Your digital file goes straight to the printer. Eco-friendly water-based inks.</p></div></div>
+        <div class="why-feat"><div class="why-num">1</div><div><h3>Order Starts at One</h3><p>Need one sample? A 24-piece merch drop? 500 for a launch? DTG handles any quantity without a setup penalty.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 4. DIMENSIONS ═══ -->
+<section class="dimensions">
+  <div class="inner dim-grid">
+    <div class="dim-text">
+      <span class="label label-t">Print Area</span>
+      <h2>DTG Print Max Dimensions</h2>
+      <p>These dimensions apply to front and back torso area of tees, long sleeves, crewneck sweaters, and hoodies.</p>
+      <div class="dim-specs">
+        <div class="dim-spec"><strong>16×20"</strong><span>Front/back print area</span></div>
+        <div class="dim-spec"><strong>10.5"</strong><span>Max height above hoodie pocket</span></div>
+      </div>
+    </div>
+    <div class="dim-images">
+      <div class="dim-img">DARKO: T-shirt with 16×20" area overlay</div>
+      <div class="dim-img">DARKO: Hoodie with max height indicator</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 5. HOW IT WORKS ═══ -->
+<section class="process">
+  <div class="inner">
+    <div class="process-header">
+      <span class="label label-t">The DTG Process</span>
+      <h2>How Direct to Garment Printing Works</h2>
+      <p>Industrial inkjet technology, engineered for fabric — not paper.</p>
+    </div>
+    <div class="process-steps">
+      <div class="p-step"><div class="p-circle">01</div><h3>Pretreat</h3><p>Solution applied to bond ink to fabric fibers. Essential for dark garments.</p></div>
+      <div class="p-step"><div class="p-circle">02</div><h3>Load & Align</h3><p>Garment placed on platen. Design positioned for exact placement.</p></div>
+      <div class="p-step"><div class="p-circle">03</div><h3>Print</h3><p>CMYK + white ink sprayed directly onto garment. Gradients in one pass.</p></div>
+      <div class="p-step"><div class="p-circle">04</div><h3>Heat Cure</h3><p>Heat-pressed to permanently lock ink. Every print inspected before packing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 6. WHO USES DTG & WHAT MAKES IT STAND OUT (MERGED) ═══ -->
+<section class="corp-vibrant">
+  <div class="inner">
+    <div class="cv-top">
+      <div class="cv-text">
+        <span class="label label-t">Built for Brands & Businesses</span>
+        <h2>Full-Color Prints That Perform as Good as They Look</h2>
+        <p>DTG isn't just about color freedom — it's about consistency, accuracy, and professional results across every piece in your order. Rich blacks, smooth gradients, crisp fine lines, and color accuracy that matches your brand standards. From startup merch drops to corporate rollouts, every garment leaves our shop looking exactly as you designed it.</p>
+        <div class="cv-tags">
+          <span class="cv-tag">Corporate branding</span>
+          <span class="cv-tag">Employee uniforms</span>
+          <span class="cv-tag">Event apparel</span>
+          <span class="cv-tag">Startup merch</span>
+          <span class="cv-tag">Clothing brands</span>
+          <span class="cv-tag">Garment labels</span>
+        </div>
+        <a href="/products" class="btn-y" style="font-size:14px;padding:12px 24px">Explore Product Catalog →</a>
+      </div>
+      <div class="cv-img">DARKO: Corporate branded DTG shirts showing print vibrancy and color accuracy up close</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 7. PRODUCTS ═══ -->
+<section class="products">
+  <div class="inner">
+    <div class="prod-header"><div><span class="label label-t">Best for DTG</span><h2>Top Blanks for DTG Printing</h2></div><a href="/products">View All Products →</a></div>
+    <div class="prod-scroll">
+      <div class="p-card"><div class="p-card-img">Bella+Canvas 3001C</div><div class="p-card-body"><div class="p-badge">Most Popular</div><h3>Bella+Canvas 3001C</h3><p class="price">From <strong>$16.00</strong>/shirt</p></div></div>
+      <div class="p-card"><div class="p-card-img">AS Colour 5026</div><div class="p-card-body"><div class="p-badge">Premium</div><h3>AS Colour Classic Tee</h3><p class="price">From <strong>$16.00</strong>/shirt</p></div></div>
+      <div class="p-card"><div class="p-card-img">Gildan Hammer H000</div><div class="p-card-body"><div class="p-badge">Value</div><h3>Gildan Hammer™ H000</h3><p class="price">From <strong>$9.37</strong>/shirt</p></div></div>
+      <div class="p-card"><div class="p-card-img">LA Apparel 1801GD</div><div class="p-card-body"><div class="p-badge">Garment Dye</div><h3>LA Apparel 1801GD</h3><p class="price">From <strong>$19.02</strong>/shirt</p></div></div>
+      <div class="p-card"><div class="p-card-img">Next Level 3600</div><div class="p-card-body"><div class="p-badge">Soft</div><h3>Next Level 3600</h3><p class="price">From <strong>$12.50</strong>/shirt</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 8. DTG PRINTING NATIONWIDE (MERGED) ═══ -->
+<section class="nationwide">
+  <div class="inner nation-grid">
+    <div class="nation-text">
+      <h2>DTG Printing Anywhere in the U.S. — Fast, Reliable, Hands-On</h2>
+      <p>Whether you're across the street in Philly or across the country, we provide the same quick turnaround, real communication, and quality control on every DTG order. No automated portals. No ticket systems. You talk to a real person who handles your order from file to shipment.</p>
+      <ul class="near-benefits">
+        <li><span class="nb"></span> 10–14 day standard turnaround (rush available)</li>
+        <li><span class="nb"></span> Direct communication with your production rep</li>
+        <li><span class="nb"></span> Every print quality-checked before it ships</li>
+        <li><span class="nb"></span> Free shipping on every order, nationwide</li>
+      </ul>
+      <a href="/request-a-quote" class="btn-dk">Let's Print →</a>
+    </div>
+    <div class="nation-img">DARKO: Digital mockup preview / shop interior</div>
+  </div>
+</section>
+
+<!-- ═══ 9. ARTWORK HELP ═══ -->
+<section class="artwork">
+  <div class="inner art-grid">
+    <div>
+      <span class="label label-y">Artwork Help</span>
+      <h2>Don't Have a Print-Ready File?</h2>
+      <p>DTG works best with high-resolution files (300 DPI+, PNG or vector). Don't have one? Our in-house designer preps your artwork as part of every order — no extra charge.</p>
+      <div class="art-checks">
+        <div class="art-chk"><span class="ac">✓</span> Logo cleanup & vectorization</div>
+        <div class="art-chk"><span class="ac">✓</span> Resolution upscaling</div>
+        <div class="art-chk"><span class="ac">✓</span> Background removal</div>
+        <div class="art-chk"><span class="ac">✓</span> Color correction for fabric</div>
+        <div class="art-chk"><span class="ac">✓</span> Original design creation</div>
+        <div class="art-chk"><span class="ac">✓</span> File format conversion</div>
+      </div>
+      <a href="/request-a-quote" class="btn-y">Upload Your File →</a>
+    </div>
+    <div class="art-visual">
+      <div class="art-box art-before">DARKO: Rough sketch / low-res file</div>
+      <div class="art-arrow">→</div>
+      <div class="art-box art-after">DARKO: Finished DTG print on shirt</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 10. WHICH METHOD? — Interactive Quiz + 3 Method Cards ═══ -->
+<section class="decision" id="decision">
+  <div class="inner">
+    <div class="dec-header">
+      <span class="label label-t">DTG vs. Screen Printing vs. Embroidery</span>
+      <h2>Which Printing Method Fits Your Order?</h2>
+      <p>Answer a few quick questions — we'll tell you the best method for your project.</p>
+    </div>
+
+    <!-- INTERACTIVE QUIZ -->
+    <div class="quiz-box" id="quiz">
+      <!-- Progress bar -->
+      <div class="quiz-progress"><div class="quiz-bar" id="quizBar" style="width:0%"></div></div>
+
+      <!-- Question screens -->
+      <div class="quiz-screen active" data-step="1">
+        <div class="quiz-q">How many pieces do you need?</div>
+        <div class="quiz-options">
+          <button class="quiz-opt" onclick="quizAnswer(1,'1-11')">1–11 pieces</button>
+          <button class="quiz-opt" onclick="quizAnswer(1,'12-50')">12–50 pieces</button>
+          <button class="quiz-opt" onclick="quizAnswer(1,'50+')">50+ pieces</button>
+        </div>
+      </div>
+
+      <div class="quiz-screen" data-step="2">
+        <div class="quiz-q">How many colors does your design have?</div>
+        <div class="quiz-options">
+          <button class="quiz-opt" onclick="quizAnswer(2,'1-4')">1–4 solid colors</button>
+          <button class="quiz-opt" onclick="quizAnswer(2,'5+')">5+ colors, gradients, or photos</button>
+        </div>
+      </div>
+
+      <div class="quiz-screen" data-step="3">
+        <div class="quiz-q">What type of garment?</div>
+        <div class="quiz-options">
+          <button class="quiz-opt" onclick="quizAnswer(3,'tee')">T-shirts or hoodies</button>
+          <button class="quiz-opt" onclick="quizAnswer(3,'polo')">Polos, caps, or jackets</button>
+          <button class="quiz-opt" onclick="quizAnswer(3,'mixed')">Mix of both</button>
+        </div>
+      </div>
+
+      <div class="quiz-screen" data-step="4">
+        <div class="quiz-q">What matters most to you?</div>
+        <div class="quiz-options">
+          <button class="quiz-opt" onclick="quizAnswer(4,'detail')">Design detail & color accuracy</button>
+          <button class="quiz-opt" onclick="quizAnswer(4,'price')">Lowest per-unit cost</button>
+          <button class="quiz-opt" onclick="quizAnswer(4,'durability')">Premium look & maximum durability</button>
+        </div>
+      </div>
+
+      <!-- RESULTS -->
+      <div class="quiz-screen" data-step="result" id="quizResult">
+        <div class="quiz-result-icon" id="resultIcon">🎯</div>
+        <div class="quiz-result-title" id="resultTitle">We recommend...</div>
+        <div class="quiz-result-method" id="resultMethod">DTG Printing</div>
+        <div class="quiz-result-why" id="resultWhy">Based on your answers, DTG is the best fit for your order.</div>
+        <div class="quiz-result-actions">
+          <a href="/request-a-quote" class="btn-y" style="font-size:14px;padding:14px 28px">Get a Free Quote →</a>
+          <button class="quiz-restart" onclick="resetQuiz()">Start over</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 METHOD CARDS — always visible below quiz -->
+    <div class="cmp-label"><h3>All Three Methods at a Glance</h3></div>
+    <div class="cmp-cards">
+      <div class="cmp-c active" id="card-dtg">
+        <h4>DTG Printing ★</h4>
+        <span class="cmp-sub">Best for: detailed designs, photos, small runs</span>
+        <dl>
+          <dt>Colors</dt><dd>Unlimited — no extra cost</dd>
+          <dt>Minimum</dt><dd>No minimum</dd>
+          <dt>Finish</dt><dd>Soft — ink absorbs into fabric</dd>
+          <dt>Price driver</dt><dd>Flat rate (garment + quantity)</dd>
+          <dt>Sweet spot</dt><dd>1–50 pieces</dd>
+        </dl>
+      </div>
+      <div class="cmp-c" id="card-sp">
+        <h4>Screen Printing</h4>
+        <span class="cmp-sub">Best for: bulk orders (12+), bold logos</span>
+        <dl>
+          <dt>Colors</dt><dd>1–8 (per-color charge)</dd>
+          <dt>Minimum</dt><dd>12 pieces</dd>
+          <dt>Finish</dt><dd>Slightly raised — ink on top</dd>
+          <dt>Price driver</dt><dd>Color count + quantity</dd>
+          <dt>Sweet spot</dt><dd>100+ pieces</dd>
+        </dl>
+      </div>
+      <div class="cmp-c" id="card-emb">
+        <h4>Embroidery</h4>
+        <span class="cmp-sub">Best for: polos, caps, jackets, uniforms</span>
+        <dl>
+          <dt>Colors</dt><dd>Thread-based (limited by complexity)</dd>
+          <dt>Minimum</dt><dd>12 pieces</dd>
+          <dt>Finish</dt><dd>Raised thread — tactile, premium</dd>
+          <dt>Price driver</dt><dd>Stitch count + quantity</dd>
+          <dt>Sweet spot</dt><dd>12+ pieces</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="cmp-footer"><a href="/services/screen-printing">Screen Printing</a> · <a href="/services/embroidery">Embroidery</a> · <a href="/blog/screen-printing-vs-dtg">Full Comparison Guide</a></div>
+  </div>
+</section>
+
+<!-- ═══ 11. PRICING ═══ -->
+<section class="pricing" id="pricing">
+  <div class="inner">
+    <div class="price-header"><span class="label label-t">DTG Pricing</span><h2>Transparent Pricing. No Color Surcharges.</h2><p>A 2-color design and a 200-color design cost exactly the same. Dark garments cost more due to pretreatment + white underbase.</p></div>
+    <div class="price-tiers">
+      <div class="tier"><h3>Samples & Prototypes</h3><div class="qty">1–11 pieces</div><div class="t-price">Quote</div><div class="t-per">Contact for exact pricing</div><p class="t-desc">Perfect for testing a design before committing to a full run.</p></div>
+      <div class="tier pop"><h3>Small Runs & Merch Drops</h3><div class="qty">12–50 pieces</div><div class="t-price">Quote</div><div class="t-per">Best value range for DTG</div><p class="t-desc">The sweet spot. Full-color prints without screen setup costs.</p></div>
+      <div class="tier"><h3>Larger Orders</h3><div class="qty">50+ pieces</div><div class="t-price">Quote</div><div class="t-per">Consider screen printing</div><p class="t-desc">At 50+ with simple designs, screen printing is usually more cost-effective. We'll tell you.</p></div>
+    </div>
+    <p class="price-note">Pricing includes artwork review and a digital proof before printing. Garment cost varies by blank selected.</p>
+    <a href="/request-a-quote" class="btn-y">Get My Exact DTG Quote →</a>
+  </div>
+</section>
+
+<!-- ═══ 12. FAQ ═══ -->
+<section class="faq" id="faq">
+  <div class="inner faq-layout">
+    <div class="faq-side"><span class="label label-t">FAQ</span><h2>DTG Printing Questions — Answered</h2><p>Everything you need to know before your first DTG order.</p></div>
+    <div>
+      <div class="fq-item"><button class="fq-q">What does DTG printing mean?</button><div class="fq-a"><div class="fq-a-inner">DTG stands for Direct to Garment. It's a digital printing method where an industrial inkjet printer sprays water-based textile ink directly onto fabric. The ink absorbs into the fibers, producing a soft, detailed, full-color print.</div></div></div>
+      <div class="fq-item"><button class="fq-q">What is DTG printing best for?</button><div class="fq-a"><div class="fq-a-inner">DTG is ideal for designs with many colors, gradients, photographic detail, or complex artwork. Best for small runs (1–50 pieces), brand samples, merch drops, and unique designs.</div></div></div>
+      <div class="fq-item"><button class="fq-q">Is DTG printing better than screen printing?</button><div class="fq-a"><div class="fq-a-inner">Neither is universally better. DTG excels at full-color, detailed designs on small runs with no setup cost. Screen printing excels at bulk orders (50+) where per-unit cost matters. We offer both and recommend the right method. <a href="/services/screen-printing">Learn about screen printing →</a></div></div></div>
+      <div class="fq-item"><button class="fq-q">Can I print full-color photos with DTG?</button><div class="fq-a"><div class="fq-a-inner">Yes. DTG prints in CMYK + white, so gradients, skin tones, and complex artwork print as designed. Provide a 300 DPI PNG for best results.</div></div></div>
+      <div class="fq-item"><button class="fq-q">Which fabrics work best for DTG?</button><div class="fq-a"><div class="fq-a-inner">100% cotton is best — ink absorbs fully into natural fibers for the softest feel. High-cotton blends (80/20+) also work well. We'll recommend the right garment when you quote.</div></div></div>
+      <div class="fq-item"><button class="fq-q">What's the minimum order for DTG?</button><div class="fq-a"><div class="fq-a-inner">No minimum. Order a single shirt or thousands. Most cost-effective for 1–50 pieces. Over 50 with simple designs? Screen printing is usually cheaper — and we'll tell you.</div></div></div>
+      <div class="fq-item"><button class="fq-q">How long does DTG printing take?</button><div class="fq-a"><div class="fq-a-inner">Standard turnaround is 10–14 business days from proof approval. Rush available — mention your deadline in the quote form.</div></div></div>
+      <div class="fq-item"><button class="fq-q">Does DTG printing fade or crack?</button><div class="fq-a"><div class="fq-a-inner">DTG prints are heat-cured permanently. Wash inside-out on cold, tumble dry low. Prints hold up through dozens of washes without cracking because ink absorbs into fibers rather than sitting on top.</div></div></div>
+      <div class="fq-item"><button class="fq-q">How much does DTG printing cost?</button><div class="fq-a"><div class="fq-a-inner">Varies by garment type, garment color (dark = pretreatment cost), and quantity. No per-color charge — a 2-color and a 20-color design cost the same. Request a free quote for exact pricing.</div></div></div>
+      <div class="fq-item"><button class="fq-q">Do you ship DTG orders nationwide?</button><div class="fq-a"><div class="fq-a-inner">Yes. Free shipping on all US orders. Based in Philadelphia with free local delivery, but serve customers everywhere in the United States.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 13. PHILLY BAND ═══ -->
+<section class="philly"><div class="inner philly-inner"><div class="philly-text"><h3>📍 Philadelphia's Custom DTG Print Shop</h3><p>Based in Philadelphia since 2014. Local pickup at 920 E Hunting Park Ave. Free delivery to Fishtown · Center City · Northern Liberties · South Philly · Old City · University City + suburbs. <a href="/screen-printing-philadelphia">Screen Printing Philadelphia →</a></p></div></div></section>
+
+<!-- ═══ 14. FINAL CTA ═══ -->
+<section class="final-cta">
+  <h2>Ready to Start Your DTG Order?</h2>
+  <p>No minimums. Unlimited colors. Free proof. Free shipping nationwide.</p>
+  <div class="final-actions"><a href="/request-a-quote" class="btn-dk">Start My Free Quote →</a><a href="tel:+12675385331" class="phone">(267) 538-5331</a></div>
+</section>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.fq-q').forEach(b=>{b.addEventListener('click',()=>{const i=b.parentElement;const o=i.classList.contains('open');document.querySelectorAll('.fq-item').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open')})});
+
+// Method Quiz
+var quizData = {};
+var totalSteps = 4;
+
+function quizAnswer(step, val) {
+  quizData[step] = val;
+  var next = step + 1;
+  // Hide current
+  document.querySelector('.quiz-screen[data-step="'+step+'"]').classList.remove('active');
+  if (next <= totalSteps) {
+    document.querySelector('.quiz-screen[data-step="'+next+'"]').classList.add('active');
+    document.getElementById('quizBar').style.width = ((next-1)/totalSteps*100) + '%';
+  } else {
+    showResult();
+  }
+}
+
+function showResult() {
+  document.getElementById('quizBar').style.width = '100%';
+  var r = calcResult();
+  document.getElementById('resultMethod').textContent = r.method;
+  document.getElementById('resultWhy').textContent = r.why;
+  document.getElementById('resultIcon').textContent = r.icon;
+  document.querySelector('.quiz-screen[data-step="result"]').classList.add('active');
+  // Highlight the matching card
+  document.querySelectorAll('.cmp-c').forEach(function(c){c.classList.remove('active')});
+  document.getElementById('card-' + r.card).classList.add('active');
+  // Scroll cards into view
+  document.getElementById('card-' + r.card).scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+function calcResult() {
+  var qty = quizData[1];
+  var colors = quizData[2];
+  var garment = quizData[3];
+  var priority = quizData[4];
+
+  // Embroidery signals
+  if (garment === 'polo' && priority === 'durability') {
+    return {method:'Embroidery', card:'emb', icon:'🧵', why:'You need polos, caps, or jackets with a premium stitched finish that survives daily wear. Embroidery is the right method — thread outlasts any ink.'};
+  }
+  if (garment === 'polo' && qty !== '1-11') {
+    return {method:'Embroidery', card:'emb', icon:'🧵', why:'For polos, caps, and jackets, embroidery gives you a professional, textured finish that printed methods can\'t match. Thread is stitched into the fabric — permanent and premium.'};
+  }
+
+  // Screen printing signals
+  if (qty === '50+' && colors === '1-4' && priority === 'price') {
+    return {method:'Screen Printing', card:'sp', icon:'🖨️', why:'For 50+ pieces with 1–4 solid colors at the lowest per-unit cost, screen printing is the clear winner. Plastisol ink is vibrant, durable, and gets cheaper at volume.'};
+  }
+  if (qty === '50+' && colors === '1-4') {
+    return {method:'Screen Printing', card:'sp', icon:'🖨️', why:'At 50+ pieces with a simple color design, screen printing delivers the lowest cost per shirt and the most durable finish. It\'s built for bulk.'};
+  }
+
+  // DTG signals (default winner on this page)
+  if (colors === '5+') {
+    return {method:'DTG Printing', card:'dtg', icon:'🎨', why:'Your design has complex colors, gradients, or photo-realistic detail — DTG prints every color at the same price with no screen setup. It\'s built for designs like yours.'};
+  }
+  if (qty === '1-11') {
+    return {method:'DTG Printing', card:'dtg', icon:'🎨', why:'For small quantities without minimums, DTG is the most cost-effective method. No screen setup fees, no per-color charges — just your design printed exactly as designed.'};
+  }
+  if (priority === 'detail') {
+    return {method:'DTG Printing', card:'dtg', icon:'🎨', why:'When design accuracy and color detail matter most, DTG delivers photo-quality results with a soft hand feel. Every gradient, every fine line — printed exactly as you designed it.'};
+  }
+
+  // Fallback: DTG for this page
+  return {method:'DTG Printing', card:'dtg', icon:'🎨', why:'Based on your order profile, DTG gives you the best combination of color freedom, flexibility, and quality. No minimums, no per-color charges, and a soft finish your customers will love.'};
+}
+
+function resetQuiz() {
+  quizData = {};
+  document.querySelectorAll('.quiz-screen').forEach(function(s){s.classList.remove('active')});
+  document.querySelector('.quiz-screen[data-step="1"]').classList.add('active');
+  document.getElementById('quizBar').style.width = '0%';
+  // Reset card highlights
+  document.querySelectorAll('.cmp-c').forEach(function(c){c.classList.remove('active')});
+  document.getElementById('card-dtg').classList.add('active');
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does DTG printing mean?","acceptedAnswer":{"@type":"Answer","text":"DTG stands for Direct to Garment. It's a digital printing method where an industrial inkjet printer sprays water-based textile ink directly onto fabric."}},{"@type":"Question","name":"What is DTG printing best for?","acceptedAnswer":{"@type":"Answer","text":"DTG is ideal for designs with many colors, gradients, photographic detail, or complex artwork. Best for small runs (1–50 pieces), brand samples, and merch drops."}},{"@type":"Question","name":"Is DTG printing better than screen printing?","acceptedAnswer":{"@type":"Answer","text":"Neither is universally better. DTG excels at full-color, detailed designs on small runs. Screen printing excels at bulk orders where per-unit cost matters."}},{"@type":"Question","name":"Can I print full-color photos with DTG?","acceptedAnswer":{"@type":"Answer","text":"Yes. DTG prints in CMYK plus white, so gradients, skin tones, and complex artwork all print as designed."}},{"@type":"Question","name":"Which fabrics work best for DTG?","acceptedAnswer":{"@type":"Answer","text":"100% cotton is best. High-cotton blends (80/20 or higher) also work well."}},{"@type":"Question","name":"What's the minimum order for DTG?","acceptedAnswer":{"@type":"Answer","text":"No minimum. Order a single shirt or thousands. Most cost-effective for 1–50 pieces."}},{"@type":"Question","name":"How long does DTG printing take?","acceptedAnswer":{"@type":"Answer","text":"10–14 business days from proof approval. Rush options are available."}},{"@type":"Question","name":"Does DTG printing fade or crack?","acceptedAnswer":{"@type":"Answer","text":"DTG prints are heat-cured permanently. When cared for properly, prints hold up through dozens of washes without cracking."}},{"@type":"Question","name":"How much does DTG printing cost?","acceptedAnswer":{"@type":"Answer","text":"Varies by garment type, garment color, and quantity. No per-color charge. Request a free quote for exact pricing."}},{"@type":"Question","name":"Do you ship DTG orders nationwide?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free shipping on all US orders. Based in Philadelphia with free local delivery."}}]}</script>
+</body>
+</html>

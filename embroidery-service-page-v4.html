@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Embroidery Services | Embroidered Apparel | Tee Vision Printing</title>
+  <meta name="description" content="Custom embroidery services for uniforms, corporate apparel, and branded gear. Thread stitched into fabric — permanent, premium, professional. Free digitizing. 12-piece minimum. Free shipping.">
+  <link rel="canonical" href="https://teevisionprinting.com/services/embroidery">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--y:#F5C800;--yg:rgba(245,200,0,0.1);--dk:#0B0B0B;--dk2:#141414;--dk3:#1C1C1C;--wh:#FFF;--iv:#FDFCF8;--cr:#F7F5F0;--ln:#ECE9E2;--st:#D6D2CA;--tx:#1A1A1A;--tx2:#5A5855;--tx3:#9A9790;--tl:#1A7A7A;--fh:'Playfair Display',Georgia,serif;--fb:'Manrope',sans-serif}
+    *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+    body{font-family:var(--fb);color:var(--tx);line-height:1.65;background:var(--wh);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}.inner{max-width:1160px;margin:0 auto;padding:0 28px}
+    .label{font-family:var(--fb);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase}.label-y{color:var(--y)}.label-t{color:var(--tl)}
+    .btn-y{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:var(--dk);font-family:var(--fb);font-weight:700;font-size:15px;padding:16px 32px;border-radius:6px;border:none;cursor:pointer;transition:all .2s;text-decoration:none}
+    .btn-y:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(245,200,0,0.25)}
+    .btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:rgba(255,255,255,.7);font-family:var(--fb);font-weight:600;font-size:15px;padding:16px 32px;border-radius:6px;border:1px solid rgba(255,255,255,0.15);transition:all .2s;text-decoration:none}
+    .btn-ghost:hover{border-color:rgba(255,255,255,0.35);color:#fff}
+    .btn-dk{display:inline-flex;align-items:center;gap:8px;background:var(--dk);color:var(--wh);font-family:var(--fb);font-weight:700;font-size:15px;padding:16px 32px;border-radius:6px;transition:transform .2s;text-decoration:none}
+    .btn-dk:hover{transform:translateY(-2px)}
+    .btn-sm{font-size:13px;padding:10px 20px}
+
+    /* ═══ 1. HERO ═══ */
+    .hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;background:var(--dk);overflow:hidden}
+    .hero-bg{position:absolute;inset:0;background:var(--dk2);display:flex;align-items:center;justify-content:center;font-size:14px;color:#333}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,11,0.95) 0%,rgba(11,11,11,0.4) 40%,rgba(11,11,11,0.15) 100%)}
+    .hero-content{position:relative;z-index:2;padding:0 0 64px;width:100%}
+    .hero-inner{max-width:1160px;margin:0 auto;padding:0 28px}
+    .hero-label{display:inline-flex;align-items:center;gap:8px;font-family:var(--fb);font-size:12px;font-weight:600;color:var(--y);margin-bottom:24px;letter-spacing:2px;text-transform:uppercase}
+    .hero-label .thread{width:32px;height:2px;background:var(--y);border-radius:1px}
+    .hero h1{font-family:var(--fh);font-size:clamp(38px,6vw,72px);font-weight:800;line-height:1.05;color:var(--wh);margin-bottom:20px;max-width:700px}
+    .hero h1 em{font-style:italic;color:var(--y)}
+    .hero-sub{font-size:18px;color:rgba(255,255,255,.55);max-width:520px;margin-bottom:32px;line-height:1.75}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+    /* ═══ 2. TRUST BAR ═══ */
+    .trustbar{background:var(--dk);padding:0 0 48px;border-bottom:1px solid rgba(255,255,255,0.06)}
+    .trust-inner{display:flex;gap:40px;flex-wrap:wrap;justify-content:center;padding-top:28px;border-top:1px solid rgba(255,255,255,0.06)}
+    .t-item{display:flex;align-items:center;gap:10px}
+    .t-dot{width:8px;height:8px;border-radius:50%;background:var(--y);flex-shrink:0}
+    .t-item span{font-size:13px;color:rgba(255,255,255,.5);font-weight:500}
+
+    /* ═══ 3. FEATURED WORK ═══ */
+    .featured{background:var(--iv);padding:80px 0}
+    .feat-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;flex-wrap:wrap;gap:12px}
+    .feat-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin:8px 0}
+    .feat-header a{font-family:var(--fb);font-size:13px;font-weight:700;color:var(--tl)}
+    .mosaic{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:240px 240px;gap:8px}
+    .mos-item{border-radius:14px;overflow:hidden;position:relative;cursor:pointer;background:var(--cr);border:1px solid var(--ln)}
+    .mos-item:nth-child(1){grid-row:1/3}
+    .mos-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#aaa;text-align:center;padding:16px;transition:transform .4s}
+    .mos-item:hover .mos-inner{transform:scale(1.03)}
+    /* Caption ALWAYS visible, not just on hover */
+    .mos-caption{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,0.7))}
+    .mos-caption .mc-tag{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--y);margin-bottom:3px}
+    .mos-caption h3{font-family:var(--fh);font-size:15px;font-weight:700;color:var(--wh);margin-bottom:2px}
+    .mos-caption p{font-size:11px;color:rgba(255,255,255,.55)}
+    /* Quote button appears on hover */
+    .mos-quote{display:none;margin-top:8px}
+    .mos-item:hover .mos-quote{display:inline-flex}
+    .mos-quote-btn{font-family:var(--fb);font-size:11px;font-weight:700;background:var(--y);color:var(--dk);padding:6px 14px;border-radius:4px;text-decoration:none}
+
+    /* ═══ 4. WHY EMBROIDERY — dark cards ═══ */
+    .why{background:var(--dk);color:var(--wh);padding:100px 0;position:relative;overflow:hidden}
+    .why::after{content:'STITCH';position:absolute;right:-20px;bottom:-30px;font-family:var(--fh);font-size:clamp(120px,16vw,240px);font-weight:900;color:rgba(255,255,255,.015);pointer-events:none;letter-spacing:-4px}
+    .why-top{max-width:680px;margin-bottom:48px;position:relative;z-index:2}
+    .why-top h2{font-family:var(--fh);font-size:clamp(30px,4vw,48px);font-weight:800;margin:12px 0 16px;line-height:1.08}
+    .why-top h2 em{font-style:italic;color:var(--y)}
+    .why-top>p{font-size:17px;color:#888;line-height:1.8}
+    .why-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative;z-index:2}
+    .why-card{background:var(--dk2);border:1px solid rgba(255,255,255,0.06);border-radius:16px;padding:32px 28px;transition:transform .2s}
+    .why-card:hover{transform:translateY(-4px)}
+    .wc-num{font-family:var(--fh);font-size:clamp(36px,4vw,56px);font-weight:800;color:var(--y);line-height:1;margin-bottom:14px}
+    .wc-label{font-family:var(--fb);font-size:15px;font-weight:700;margin-bottom:8px}
+    .why-card p{font-size:13px;color:#777;line-height:1.6}
+
+    /* ═══ 5. STITCH METHODS ═══ */
+    .methods{background:var(--iv);padding:100px 0}
+    .meth-header{margin-bottom:40px}
+    .meth-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin:8px 0}
+    .meth-header p{font-size:16px;color:var(--tx2)}
+    .meth-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .m-card{border-radius:18px;overflow:hidden;background:var(--wh);border:2px solid var(--ln);transition:all .3s;cursor:pointer}
+    .m-card:hover{border-color:var(--st);transform:translateY(-4px)}
+    .m-card.active{border-color:var(--y);box-shadow:0 8px 30px rgba(245,200,0,0.08)}
+    .m-card-img{aspect-ratio:4/3;background:var(--cr);display:flex;align-items:center;justify-content:center;font-size:12px;color:#aaa;text-align:center;padding:12px}
+    .m-card-body{padding:18px}
+    .m-card-body h3{font-family:var(--fh);font-size:17px;font-weight:700;margin-bottom:6px}
+    .m-card-body .m-short{font-size:13px;color:var(--tx2);line-height:1.5}
+    .m-card-expand{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 18px}
+    .m-card.active .m-card-expand{max-height:200px}
+    .m-expand-inner{padding:0 0 18px;border-top:1px solid var(--ln);margin-top:10px;padding-top:12px}
+    .m-expand-inner p{font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:6px}
+    .m-expand-inner .m-best{font-size:12px;font-weight:600;color:var(--tl)}
+
+    /* ═══ 6. DIMENSIONS INTERACTIVE ═══ */
+    .dimensions{background:var(--dk);color:var(--wh);padding:100px 0}
+    .dim-header{margin-bottom:48px}
+    .dim-header h2{font-family:var(--fh);font-size:clamp(28px,4vw,42px);font-weight:800;margin:12px 0}
+    .dim-header h2 em{font-style:italic;color:var(--y)}
+    .dim-header p{font-size:16px;color:#888;max-width:560px;line-height:1.7}
+    .garment-sel{display:flex;gap:6px;margin-bottom:40px;overflow-x:auto;padding-bottom:8px}
+    .g-btn{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 18px;border-radius:12px;cursor:pointer;background:var(--dk2);border:2px solid rgba(255,255,255,0.06);transition:all .25s;min-width:90px}
+    .g-btn:hover{border-color:rgba(255,255,255,0.15)}
+    .g-btn.active{border-color:var(--y);background:rgba(245,200,0,0.06)}
+    .g-btn-icon{font-size:24px;filter:grayscale(1) brightness(0.7);transition:filter .25s}
+    .g-btn.active .g-btn-icon{filter:none}
+    .g-btn-name{font-size:11px;font-weight:600;color:#666;transition:color .25s}
+    .g-btn.active .g-btn-name{color:var(--y)}
+    .dim-display{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;min-height:380px}
+    .dim-visual{position:relative;display:flex;justify-content:center;padding:32px}
+    .dim-garment-img{width:100%;max-width:340px;aspect-ratio:3/4;background:var(--dk2);border-radius:16px;border:1px solid rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;font-size:12px;color:#444;text-align:center;padding:20px;position:relative;overflow:hidden}
+    .hotspot{position:absolute;cursor:pointer;transition:all .3s}
+    .hotspot-ring{width:100%;height:100%;border:2px solid var(--y);border-radius:8px;display:flex;align-items:center;justify-content:center;background:rgba(245,200,0,0.08);transition:all .3s}
+    .hotspot.active .hotspot-ring{background:rgba(245,200,0,0.2);box-shadow:0 0 20px rgba(245,200,0,0.15);border-width:3px}
+    .hotspot-label{font-family:var(--fb);font-size:11px;font-weight:700;color:var(--y);white-space:nowrap}
+    .dim-details{padding-top:12px}
+    .dim-g-title{font-family:var(--fh);font-size:26px;font-weight:800;margin-bottom:6px}
+    .dim-g-sub{font-size:13px;color:#888;margin-bottom:24px}
+    .pl-list{}
+    .pl-item{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.06);cursor:pointer;transition:padding .2s}
+    .pl-item:last-child{border-bottom:none}
+    .pl-item:hover,.pl-item.active{padding-left:8px}
+    .pl-size{font-family:var(--fh);font-size:20px;font-weight:800;color:var(--y);min-width:70px;flex-shrink:0}
+    .pl-info h4{font-family:var(--fb);font-size:13px;font-weight:700;color:var(--wh);margin-bottom:2px}
+    .pl-info p{font-size:11px;color:#666;line-height:1.5}
+
+    /* ═══ 7. BY INDUSTRY — auto-switching tabs ═══ */
+    .industries{background:var(--cr);padding:80px 0}
+    .ind-header{margin-bottom:32px}
+    .ind-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin:8px 0}
+    .ind-icons{display:flex;gap:0;border:1px solid var(--ln);border-radius:14px;overflow:hidden;margin-bottom:0}
+    .ind-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 12px;cursor:pointer;background:var(--wh);border-right:1px solid var(--ln);transition:all .2s}
+    .ind-btn:last-child{border-right:none}
+    .ind-btn:hover{background:var(--iv)}
+    .ind-btn.active{background:var(--dk);color:var(--wh)}
+    .ind-btn .ib-icon{font-size:22px}
+    .ind-btn .ib-name{font-size:11px;font-weight:600;color:var(--tx3);text-align:center;line-height:1.2}
+    .ind-btn.active .ib-name{color:var(--y)}
+    /* Progress bar under active tab */
+    .ind-btn.active{position:relative}
+    .ind-btn.active::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--y);animation:indProgress 5s linear}
+    @keyframes indProgress{from{width:0}to{width:100%}}
+    .ind-detail{padding:28px 0;display:none;animation:indFade .3s ease}
+    .ind-detail.active{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+    @keyframes indFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .ind-detail-text h3{font-family:var(--fh);font-size:22px;font-weight:700;margin-bottom:8px}
+    .ind-detail-text p{font-size:15px;color:var(--tx2);line-height:1.7;margin-bottom:16px}
+    .id-features{list-style:none;padding:0}
+    .id-features li{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:13px;color:var(--tx2)}
+    .id-features .idf{width:6px;height:6px;border-radius:50%;background:var(--y);flex-shrink:0}
+    .ind-detail-img{aspect-ratio:16/9;border-radius:14px;background:var(--ln);display:flex;align-items:center;justify-content:center;font-size:12px;color:#aaa}
+
+    /* ═══ 8. HOW IT WORKS ═══ */
+    .process{background:var(--iv);padding:100px 0}
+    .proc-header{text-align:center;max-width:600px;margin:0 auto 56px}
+    .proc-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin:8px 0}
+    .proc-header p{font-size:16px;color:var(--tx2)}
+    .proc-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+    .proc-steps::before{content:'';position:absolute;top:44px;left:80px;right:80px;height:2px;background:var(--ln);z-index:0}
+    .p-step{text-align:center;position:relative;z-index:1;padding:0 8px}
+    .p-circle{width:88px;height:88px;border-radius:50%;background:var(--y);color:var(--dk);font-family:var(--fh);font-size:32px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;border:5px solid var(--iv);box-shadow:0 4px 16px rgba(245,200,0,0.12)}
+    .p-step h3{font-family:var(--fb);font-size:14px;font-weight:700;margin-bottom:4px}
+    .p-step p{font-size:12px;color:var(--tx2);line-height:1.6}
+
+    /* ═══ 9. BEST PRODUCTS ═══ */
+    .products{background:var(--wh);padding:100px 0}
+    .prod-header{margin-bottom:32px}
+    .prod-header h2{font-family:var(--fh);font-size:clamp(22px,2.5vw,30px);font-weight:800;margin:8px 0}
+    .prod-tabs{display:flex;gap:4px;margin-bottom:32px}
+    .prod-tab{font-family:var(--fb);font-size:13px;font-weight:600;padding:10px 20px;border-radius:100px;cursor:pointer;border:1px solid var(--ln);background:transparent;color:var(--tx2);transition:all .2s}
+    .prod-tab.active{background:var(--dk);color:var(--wh);border-color:var(--dk)}
+    .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .pg-card{border-radius:14px;overflow:hidden;border:1px solid var(--ln);background:var(--iv);transition:transform .2s}
+    .pg-card:hover{transform:translateY(-3px)}
+    .pg-card-img{aspect-ratio:1;background:var(--cr);display:flex;align-items:center;justify-content:center;font-size:11px;color:#bbb}
+    .pg-card-body{padding:14px}
+    .pg-card-body h3{font-family:var(--fb);font-size:13px;font-weight:700;margin-bottom:3px}
+    .pg-card-body .price{font-size:12px;color:var(--tx2)}
+    .pg-card-body .price strong{color:var(--dk)}
+
+    /* ═══ 10. OUTFITTING + PRICING combined ═══ */
+    .outfit-price{background:var(--dk);color:var(--wh);padding:80px 0}
+    .op-top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,0.06)}
+    .op-top h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin-bottom:10px}
+    .op-top>div>p{font-size:16px;color:#888;max-width:560px}
+    .price-header{margin-bottom:36px}
+    .price-header h3{font-family:var(--fh);font-size:clamp(22px,2.5vw,30px);font-weight:800;margin-bottom:8px}
+    .price-header p{font-size:15px;color:#888}
+    .price-bar{display:flex;gap:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);margin-bottom:20px}
+    .pb-seg{flex:1;padding:28px 24px;background:var(--dk2);border-right:1px solid rgba(255,255,255,0.06);text-align:center;transition:all .2s}
+    .pb-seg:last-child{border-right:none}
+    .pb-seg.pop{background:rgba(245,200,0,0.08);position:relative;border:1px solid rgba(245,200,0,0.2)}
+    .pb-seg.pop::before{content:'MOST COMMON';position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--y);color:var(--dk);font-family:var(--fb);font-size:9px;font-weight:700;padding:3px 12px;border-radius:0 0 8px 8px;letter-spacing:1px}
+    .pb-seg h4{font-family:var(--fb);font-size:14px;font-weight:700;margin-bottom:4px;color:var(--wh)}
+    .pb-seg.pop h4{color:var(--y)}
+    .pb-seg .stitch{font-size:12px;color:#666;margin-bottom:12px}
+    .pb-seg .p-price{font-family:var(--fh);font-size:24px;font-weight:800;color:var(--wh)}
+    .pb-seg.pop .p-price{color:var(--y)}
+    .price-note{font-size:13px;color:#666;line-height:1.7;margin-bottom:24px}
+
+    /* ═══ 11. WHICH METHOD QNA ═══ */
+    .decision{background:var(--iv);padding:100px 0}
+    .dec-header{text-align:center;max-width:640px;margin:0 auto 48px}
+    .dec-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin:8px 0}
+    .dec-header p{font-size:16px;color:var(--tx2)}
+    .dec-question{background:var(--dk);border-radius:24px;padding:48px;text-align:center;margin-bottom:32px}
+    .dec-q-text{font-family:var(--fh);font-size:clamp(20px,2.5vw,28px);font-weight:800;color:var(--wh);margin-bottom:32px}
+    .dec-options{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .dec-opt{padding:16px 28px;border-radius:14px;cursor:pointer;background:rgba(255,255,255,0.04);border:2px solid rgba(255,255,255,0.1);font-family:var(--fb);font-size:15px;font-weight:600;color:#ccc;transition:all .25s;text-align:center;min-width:180px}
+    .dec-opt:hover{border-color:var(--y);background:rgba(245,200,0,0.06);color:var(--wh);transform:translateY(-2px)}
+    .dec-result{display:none;text-align:center;padding:48px;background:var(--dk);border-radius:24px;animation:indFade .4s ease}
+    .dec-result.show{display:block}
+    .dr-icon{font-size:48px;margin-bottom:12px}
+    .dr-title{font-size:13px;color:#888;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
+    .dr-method{font-family:var(--fh);font-size:clamp(28px,4vw,44px);font-weight:900;color:var(--y);margin-bottom:12px}
+    .dr-why{font-size:16px;color:#999;max-width:520px;margin:0 auto 24px;line-height:1.7}
+    .dr-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .dr-reset{background:transparent;border:1px solid rgba(255,255,255,0.12);color:#888;font-family:var(--fb);font-size:14px;font-weight:600;padding:14px 24px;border-radius:6px;cursor:pointer;transition:all .2s}
+    .dr-reset:hover{border-color:rgba(255,255,255,0.3);color:#ccc}
+
+    /* ═══ 12. READY TO START ═══ */
+    .ready-cta{background:var(--y);padding:72px 0;text-align:center;position:relative;overflow:hidden}
+    .ready-cta::before{content:'';position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:rgba(0,0,0,.04);pointer-events:none}
+    .ready-cta h2{font-family:var(--fh);font-size:clamp(26px,4vw,42px);font-weight:900;color:var(--dk);margin-bottom:10px}
+    .ready-cta p{font-size:16px;color:rgba(0,0,0,.5);margin-bottom:28px}
+    .ready-actions{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap}
+    .phone{font-family:var(--fb);font-size:20px;font-weight:700;color:var(--dk)}
+
+    /* ═══ 13. FREE DIGITIZING ═══ */
+    .digitize{background:var(--wh);padding:100px 0}
+    .digi-split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .digi-text h2{font-family:var(--fh);font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:14px}
+    .digi-text>p{font-size:16px;color:var(--tx2);line-height:1.75;margin-bottom:24px}
+    .digi-list{list-style:none;padding:0;margin-bottom:28px}
+    .digi-list li{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:14px;color:var(--tx2)}
+    .digi-list .dl-dot{width:20px;height:20px;border-radius:4px;background:var(--yg);color:var(--y);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0}
+    .digi-img{aspect-ratio:4/3;border-radius:14px;background:var(--cr);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;font-size:12px;color:#aaa;padding:20px}
+
+    /* ═══ 14. BLOG ═══ */
+    .blog{background:var(--iv);padding:80px 0}
+    .blog-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;flex-wrap:wrap;gap:12px}
+    .blog-header h2{font-family:var(--fh);font-size:clamp(22px,2.5vw,28px);font-weight:800}
+    .blog-header a{font-family:var(--fb);font-size:13px;font-weight:700;color:var(--tl)}
+    .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .blog-card{border-radius:14px;overflow:hidden;border:1px solid var(--ln);background:var(--wh);transition:transform .2s}
+    .blog-card:hover{transform:translateY(-3px)}
+    .blog-card-img{aspect-ratio:16/9;background:var(--cr);display:flex;align-items:center;justify-content:center;font-size:11px;color:#aaa}
+    .blog-card-body{padding:18px}
+    .blog-card-body .blog-tag{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--tl);margin-bottom:6px}
+    .blog-card-body h3{font-family:var(--fh);font-size:16px;font-weight:700;margin-bottom:6px;line-height:1.3}
+    .blog-card-body p{font-size:12px;color:var(--tx3);line-height:1.5}
+
+    /* ═══ 15. FAQ ═══ */
+    .faq{background:var(--wh);padding:100px 0}
+    .faq-header{margin-bottom:48px}
+    .faq-header h2{font-family:var(--fh);font-size:clamp(24px,3vw,34px);font-weight:800;margin:8px 0}
+    .faq-list{max-width:800px}
+    .fq-item{border-bottom:1px solid var(--ln)}
+    .fq-q{width:100%;background:none;border:none;padding:20px 0;font-family:var(--fh);font-size:17px;font-weight:600;color:var(--dk);text-align:left;cursor:pointer;display:flex;justify-content:space-between;gap:20px;line-height:1.35}
+    .fq-q::after{content:'+';font-family:var(--fb);font-size:22px;color:var(--st);flex-shrink:0}
+    .fq-item.open .fq-q::after{content:'\2212'}
+    .fq-a{max-height:0;overflow:hidden;transition:max-height .3s}
+    .fq-a-inner{padding:0 0 20px;font-size:15px;color:var(--tx2);line-height:1.8;max-width:680px}
+    .fq-a-inner a{color:var(--tl);font-weight:600}
+    .fq-item.open .fq-a{max-height:350px}
+
+    /* ═══ 16. PHILLY ═══ */
+    .philly{background:var(--cr);padding:32px 0;border-top:1px solid var(--ln)}
+    .philly-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    .philly-text h3{font-family:var(--fb);font-size:15px;font-weight:700;margin-bottom:4px}
+    .philly-text p{font-size:13px;color:var(--tx2)}
+    .philly-text a{color:var(--tl);font-weight:700;font-size:13px}
+
+    @media(max-width:900px){
+      .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mos-item:nth-child(1){grid-row:auto}
+      .why-cards{grid-template-columns:1fr}
+      .meth-grid{grid-template-columns:1fr 1fr}
+      .dim-display{grid-template-columns:1fr}
+      .ind-detail.active{grid-template-columns:1fr}.ind-detail-img{display:none}
+      .proc-steps{grid-template-columns:1fr 1fr;gap:24px}.proc-steps::before{display:none}
+      .prod-grid{grid-template-columns:1fr 1fr}
+      .op-top{grid-template-columns:1fr}
+      .price-bar{flex-direction:column}.pb-seg{border-right:none;border-bottom:1px solid rgba(255,255,255,0.06)}
+      .digi-split{grid-template-columns:1fr}.digi-img{display:none}
+      .blog-grid{grid-template-columns:1fr}
+      .ind-icons{flex-wrap:wrap}.ind-btn{min-width:33%}
+    }
+    @media(max-width:600px){
+      .mosaic{grid-template-columns:1fr}
+      .meth-grid,.proc-steps,.prod-grid{grid-template-columns:1fr}
+      .dec-options{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="hero-bg">DARKO: Full-bleed macro — embroidery needle stitching thread into polo</div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content"><div class="hero-inner">
+    <div class="hero-label"><span class="thread"></span> Custom Embroidery Services</div>
+    <h1>Stitched, not printed.<br><em>Built to last.</em></h1>
+    <p class="hero-sub">Custom embroidery for uniforms, corporate apparel, and branded gear. Thread sewn directly into fabric — permanent, premium, and professional.</p>
+    <div class="hero-ctas"><a href="/request-a-quote" class="btn-y">Get an Embroidery Quote →</a><a href="#methods" class="btn-ghost">See Stitch Methods ↓</a></div>
+  </div></div>
+</section>
+
+<!-- 2. TRUST BAR -->
+<section class="trustbar"><div class="inner"><div class="trust-inner">
+  <div class="t-item"><span class="t-dot"></span><span>12-piece minimum</span></div>
+  <div class="t-item"><span class="t-dot"></span><span>10–14 day turnaround</span></div>
+  <div class="t-item"><span class="t-dot"></span><span>Free digitizing</span></div>
+  <div class="t-item"><span class="t-dot"></span><span>Free shipping</span></div>
+  <div class="t-item"><span class="t-dot"></span><span>Free proof</span></div>
+</div></div></section>
+
+<!-- 3. FEATURED WORK — captions always visible, quote btn on hover -->
+<section class="featured"><div class="inner">
+  <div class="feat-header"><div><span class="label label-t">Featured Work</span><h2>Real Embroidery. Real Clients.</h2></div><a href="/past-projects">See all work →</a></div>
+  <div class="mosaic">
+    <div class="mos-item"><div class="mos-inner">DARKO: Corporate polos — large hero shot</div><div class="mos-caption"><div class="mc-tag">Corporate</div><h3>Restaurant Staff — 60 Polos</h3><p>Flat stitch · Port Authority · 10 days</p><div class="mos-quote"><a href="/request-a-quote" class="mos-quote-btn">Get a Quote →</a></div></div></div>
+    <div class="mos-item"><div class="mos-inner">DARKO: 3D puff caps</div><div class="mos-caption"><div class="mc-tag">Sports</div><h3>Team Caps — 3D Puff</h3><p>Richardson 112</p><div class="mos-quote"><a href="/request-a-quote" class="mos-quote-btn">Get a Quote →</a></div></div></div>
+    <div class="mos-item"><div class="mos-inner">DARKO: Quarter-zip jackets</div><div class="mos-caption"><div class="mc-tag">Corporate</div><h3>Quarter-Zips — 40 pcs</h3><p>Charles River</p><div class="mos-quote"><a href="/request-a-quote" class="mos-quote-btn">Get a Quote →</a></div></div></div>
+    <div class="mos-item"><div class="mos-inner">DARKO: Appliqué hoodie</div><div class="mos-caption"><div class="mc-tag">Brand</div><h3>Brand Hoodies</h3><p>Tackle twill</p><div class="mos-quote"><a href="/request-a-quote" class="mos-quote-btn">Get a Quote →</a></div></div></div>
+    <div class="mos-item"><div class="mos-inner">DARKO: Embroidered totes</div><div class="mos-caption"><div class="mc-tag">Events</div><h3>Custom Totes</h3><p>Center front</p><div class="mos-quote"><a href="/request-a-quote" class="mos-quote-btn">Get a Quote →</a></div></div></div>
+  </div>
+</div></section>
+
+<!-- 4. WHY EMBROIDERY — dark cards -->
+<section class="why"><div class="inner">
+  <div class="why-top"><span class="label label-y">Why Embroidery</span><h2>Ink fades.<br><em>Thread doesn't.</em></h2><p>Embroidery isn't another printing method — it's fundamentally different. Thread is sewn directly into your garment, creating a permanent, textured finish that outlasts any ink.</p></div>
+  <div class="why-cards">
+    <div class="why-card"><div class="wc-num">500+</div><div class="wc-label">Washes Without Fading</div><p>Embroidered logos survive industrial laundering, daily wear, and years of use. No cracking, no peeling — the thread is physically part of the fabric.</p></div>
+    <div class="why-card"><div class="wc-num">3D</div><div class="wc-label">Tactile Dimension</div><p>Raised thread creates a finish you can feel. Puff embroidery lifts the design off the garment. Printing sits flat — embroidery stands out.</p></div>
+    <div class="why-card"><div class="wc-num">100%</div><div class="wc-label">Professional Perception</div><p>Stitched logos on polos, caps, and jackets signal quality. Embroidery is the standard for corporate and branded apparel worldwide.</p></div>
+  </div>
+</div></section>
+
+<!-- 5. STITCH METHODS -->
+<section class="methods" id="methods"><div class="inner">
+  <div class="meth-header"><span class="label label-t">Stitch Methods</span><h2>Four Ways to Stitch Your Design</h2><p>Each technique produces a different look and feel. We'll recommend the right method for your design and garment.</p></div>
+  <div class="meth-grid">
+    <div class="m-card active" onclick="toggleM(this)"><div class="m-card-img">DARKO: Flat stitch close-up</div><div class="m-card-body"><h3>Flat Stitch</h3><div class="m-short">Most popular. Clean, professional, versatile.</div></div><div class="m-card-expand"><div class="m-expand-inner"><p>Polyester thread stitched flat against fabric. Works for any design size. The go-to for corporate and uniform orders.</p><div class="m-best">Best for: polos, jackets, bags, any logo size</div></div></div></div>
+    <div class="m-card" onclick="toggleM(this)"><div class="m-card-img">DARKO: 3D puff close-up</div><div class="m-card-body"><h3>3D Puff</h3><div class="m-short">Raised 3D effect. Logos that pop.</div></div><div class="m-card-expand"><div class="m-expand-inner"><p>Foam underneath stitching creates a raised look. Best for caps and bold sport logos with solid colors.</p><div class="m-best">Best for: caps, hats, bold sport logos</div></div></div></div>
+    <div class="m-card" onclick="toggleM(this)"><div class="m-card-img">DARKO: Flat + puff combo</div><div class="m-card-body"><h3>Flat + 3D Puff</h3><div class="m-short">Combined depth and detail.</div></div><div class="m-card-expand"><div class="m-expand-inner"><p>Puff lifts the primary element while flat stitch handles detail work. Visual depth without sacrificing fine elements.</p><div class="m-best">Best for: logos with bold + fine elements</div></div></div></div>
+    <div class="m-card" onclick="toggleM(this)"><div class="m-card-img">DARKO: Appliqué twill</div><div class="m-card-body"><h3>Appliqué Twill</h3><div class="m-short">Cut fabric + stitched border. Varsity style.</div></div><div class="m-card-expand"><div class="m-expand-inner"><p>Twill fabric shapes with stitched edges. Clean varsity look for large letters and numbers. Cost-effective for big designs.</p><div class="m-best">Best for: varsity letters, large numbers, solid shapes</div></div></div></div>
+  </div>
+</div></section>
+
+<!-- 6. DIMENSIONS INTERACTIVE -->
+<section class="dimensions"><div class="inner">
+  <div class="dim-header"><span class="label label-y">Placement & Dimensions</span><h2>Embroidery <em>Max Dimensions</em></h2><p>Every garment has specific embroidery zones. Select a garment to see where we can stitch and how big your design can be.</p></div>
+  <div class="garment-sel" id="gSel">
+    <div class="g-btn active" onclick="selG(0)"><span class="g-btn-icon">👕</span><span class="g-btn-name">T-Shirt</span></div>
+    <div class="g-btn" onclick="selG(1)"><span class="g-btn-icon">🧢</span><span class="g-btn-name">Cap Front</span></div>
+    <div class="g-btn" onclick="selG(2)"><span class="g-btn-icon">🧢</span><span class="g-btn-name">Cap Back</span></div>
+    <div class="g-btn" onclick="selG(3)"><span class="g-btn-icon">🧥</span><span class="g-btn-name">Hoodie</span></div>
+    <div class="g-btn" onclick="selG(4)"><span class="g-btn-icon">👖</span><span class="g-btn-name">Sweats</span></div>
+    <div class="g-btn" onclick="selG(5)"><span class="g-btn-icon">🎒</span><span class="g-btn-name">Tote</span></div>
+    <div class="g-btn" onclick="selG(6)"><span class="g-btn-icon">🩳</span><span class="g-btn-name">Shorts</span></div>
+  </div>
+  <div class="dim-display">
+    <div class="dim-visual"><div class="dim-garment-img" id="gImg"><span id="gImgTxt">DARKO: T-shirt with zones</span></div></div>
+    <div class="dim-details"><div class="dim-g-title" id="gTitle">T-Shirt</div><div class="dim-g-sub" id="gSub">Front and back placements</div><div class="pl-list" id="plList"></div></div>
+  </div>
+</div></section>
+
+<!-- 7. BY INDUSTRY — auto-switching -->
+<section class="industries"><div class="inner">
+  <div class="ind-header"><span class="label label-t">By Industry</span><h2>Custom Embroidery for Every Industry</h2></div>
+  <div class="ind-icons" id="indIcons">
+    <div class="ind-btn active" onclick="selInd(0,true)"><span class="ib-icon">🏪</span><span class="ib-name">Restaurant</span></div>
+    <div class="ind-btn" onclick="selInd(1,true)"><span class="ib-icon">🏢</span><span class="ib-name">Corporate</span></div>
+    <div class="ind-btn" onclick="selInd(2,true)"><span class="ib-icon">⚽</span><span class="ib-name">Sports</span></div>
+    <div class="ind-btn" onclick="selInd(3,true)"><span class="ib-icon">🎓</span><span class="ib-name">Schools</span></div>
+    <div class="ind-btn" onclick="selInd(4,true)"><span class="ib-icon">🔧</span><span class="ib-name">Trades</span></div>
+    <div class="ind-btn" onclick="selInd(5,true)"><span class="ib-icon">🏥</span><span class="ib-name">Medical</span></div>
+  </div>
+  <div id="indPanels">
+    <div class="ind-detail active" data-ind="0"><div class="ind-detail-text"><h3>Restaurants & Hospitality</h3><p>Branded polos, aprons, and chef coats that survive daily wear and commercial laundering.</p><ul class="id-features"><li><span class="idf"></span> Branded polos for front-of-house</li><li><span class="idf"></span> Chef coats with logo</li><li><span class="idf"></span> Aprons, hats, server wear</li><li><span class="idf"></span> Industrial wash-safe</li></ul></div><div class="ind-detail-img">DARKO: Restaurant staff in embroidered polos</div></div>
+    <div class="ind-detail" data-ind="1"><div class="ind-detail-text"><h3>Corporate & Office</h3><p>Company polos, quarter-zips, and bags with clean, professional logo placement.</p><ul class="id-features"><li><span class="idf"></span> Left chest on polos</li><li><span class="idf"></span> Quarter-zips and soft shells</li><li><span class="idf"></span> Bags and laptop sleeves</li><li><span class="idf"></span> Consistent branding</li></ul></div><div class="ind-detail-img">DARKO: Corporate team in quarter-zips</div></div>
+    <div class="ind-detail" data-ind="2"><div class="ind-detail-text"><h3>Sports & Teams</h3><p>Warmups, coach gear, and caps with embroidered numbers and logos.</p><ul class="id-features"><li><span class="idf"></span> 3D puff caps</li><li><span class="idf"></span> Warmup jackets</li><li><span class="idf"></span> Player names/numbers</li><li><span class="idf"></span> Booster club merch</li></ul></div><div class="ind-detail-img">DARKO: Sports caps with 3D puff</div></div>
+    <div class="ind-detail" data-ind="3"><div class="ind-detail-text"><h3>Schools & Education</h3><p>Staff polos, booster club hats, and graduation stoles with school branding.</p><ul class="id-features"><li><span class="idf"></span> Staff and faculty polos</li><li><span class="idf"></span> Graduation stoles</li><li><span class="idf"></span> Booster club hats</li><li><span class="idf"></span> Spirit wear</li></ul></div><div class="ind-detail-img">DARKO: School staff polos</div></div>
+    <div class="ind-detail" data-ind="4"><div class="ind-detail-text"><h3>Trades & Construction</h3><p>Work jackets, hard hat liners, hi-vis vests — thread that survives the job site.</p><ul class="id-features"><li><span class="idf"></span> Carhartt and work jackets</li><li><span class="idf"></span> Hi-vis safety vests</li><li><span class="idf"></span> Hard hat liners</li><li><span class="idf"></span> Tool bags</li></ul></div><div class="ind-detail-img">DARKO: Trade worker in embroidered jacket</div></div>
+    <div class="ind-detail" data-ind="5"><div class="ind-detail-text"><h3>Medical & Healthcare</h3><p>Scrub jackets, lab coats, and branded medical wear for your practice.</p><ul class="id-features"><li><span class="idf"></span> Scrub jackets with logo</li><li><span class="idf"></span> Lab coats with name</li><li><span class="idf"></span> Medical bags</li><li><span class="idf"></span> Professional appearance</li></ul></div><div class="ind-detail-img">DARKO: Medical staff in scrub jackets</div></div>
+  </div>
+</div></section>
+
+<!-- 8. HOW IT WORKS -->
+<section class="process"><div class="inner">
+  <div class="proc-header"><span class="label label-t">How It Works</span><h2>From Logo to Stitched Garment</h2><p>Every embroidery order follows this process. We handle everything — you just approve.</p></div>
+  <div class="proc-steps">
+    <div class="p-step"><div class="p-circle">01</div><h3>Digitize</h3><p>Your logo is converted to a stitch file by hand — optimized for thread, not pixels.</p></div>
+    <div class="p-step"><div class="p-circle">02</div><h3>Proof</h3><p>We send a digital mockup on your exact garment. Nothing stitches without your approval.</p></div>
+    <div class="p-step"><div class="p-circle">03</div><h3>Stitch</h3><p>Machine embroiders thread directly into fabric. Each piece quality-checked during production.</p></div>
+    <div class="p-step"><div class="p-circle">04</div><h3>QC & Ship</h3><p>Every piece inspected for stitch accuracy. Free shipping nationwide. 10–14 business days.</p></div>
+  </div>
+</div></section>
+
+<!-- 9. BEST PRODUCTS -->
+<section class="products"><div class="inner">
+  <div class="prod-header"><span class="label label-t">Best for Embroidery</span><h2>Top Products for Embroidery</h2></div>
+  <div class="prod-tabs">
+    <button class="prod-tab active" onclick="switchProd(this,'all')">All</button>
+    <button class="prod-tab" onclick="switchProd(this,'polos')">Polos</button>
+    <button class="prod-tab" onclick="switchProd(this,'caps')">Caps</button>
+    <button class="prod-tab" onclick="switchProd(this,'jackets')">Jackets</button>
+  </div>
+  <div class="prod-grid">
+    <div class="pg-card" data-cat="polos"><div class="pg-card-img">Port Authority Polo</div><div class="pg-card-body"><h3>Port Authority Silk Touch</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="caps"><div class="pg-card-img">Richardson 112</div><div class="pg-card-body"><h3>Richardson 112 Trucker</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="polos"><div class="pg-card-img">Nike Dri-FIT Polo</div><div class="pg-card-body"><h3>Nike Dri-FIT Micro Polo</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="jackets"><div class="pg-card-img">Charles River Quarter-Zip</div><div class="pg-card-body"><h3>Charles River Quarter-Zip</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="jackets"><div class="pg-card-img">Carhartt Duck Jacket</div><div class="pg-card-body"><h3>Carhartt Duck Jacket</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="caps"><div class="pg-card-img">Flexfit 6277</div><div class="pg-card-body"><h3>Flexfit Structured Cap</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="polos"><div class="pg-card-img">Team 365 Polo</div><div class="pg-card-body"><h3>Team 365 Zone Polo</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+    <div class="pg-card" data-cat="jackets"><div class="pg-card-img">Port Authority Soft Shell</div><div class="pg-card-body"><h3>Port Authority Soft Shell</h3><p class="price">From <strong>$XX</strong>/ea</p></div></div>
+  </div>
+  <div style="text-align:center;margin-top:28px"><a href="/products" style="font-size:13px;font-weight:700;color:var(--tl)">View All Embroidery Products →</a></div>
+</div></section>
+
+<!-- 10. OUTFITTING + PRICING combined -->
+<section class="outfit-price"><div class="inner">
+  <div class="op-top"><div><h2>Outfitting a team of 25+?</h2><p>We handle full uniform programs — logo digitizing, garment selection, size collection, and delivery. One point of contact. Consistent branding across every piece.</p></div><a href="/request-a-quote" class="btn-y">Start a Uniform Program →</a></div>
+  <div class="price-header"><span class="label label-y">Embroidery Pricing</span><h3>Priced by Stitch Count — Not by Color</h3><p>Thread color count doesn't affect price. A 2-color and 6-color logo with the same stitch count cost the same.</p></div>
+  <div class="price-bar">
+    <div class="pb-seg"><h4>Small Logo</h4><div class="stitch">Up to 5K stitches</div><div class="p-price">Quote</div></div>
+    <div class="pb-seg pop"><h4>Standard Logo</h4><div class="stitch">5K–10K stitches</div><div class="p-price">Quote</div></div>
+    <div class="pb-seg"><h4>Large / Complex</h4><div class="stitch">10K+ stitches</div><div class="p-price">Quote</div></div>
+  </div>
+  <p class="price-note">Includes free digitizing, free proof, free shipping. Garment cost varies. Volume discounts at 50+ pieces.</p>
+  <a href="/request-a-quote" class="btn-y btn-sm">Get My Embroidery Quote →</a>
+</div></section>
+
+<!-- 11. WHICH METHOD QNA -->
+<section class="decision" id="decision"><div class="inner">
+  <div class="dec-header"><span class="label label-t">Which Method?</span><h2>Embroidery, Screen Printing, or DTG?</h2><p>Answer one question — we'll point you to the right method.</p></div>
+  <div class="dec-question" id="decQ">
+    <div class="dec-q-text">What are you printing?</div>
+    <div class="dec-options">
+      <div class="dec-opt" onclick="pickM('emb')">Polos, caps, jackets,<br>or uniforms</div>
+      <div class="dec-opt" onclick="pickM('sp')">T-shirts or hoodies<br>in bulk (50+)</div>
+      <div class="dec-opt" onclick="pickM('dtg')">Detailed art, photos,<br>or small runs (1–50)</div>
+    </div>
+  </div>
+  <div class="dec-result" id="decR">
+    <div class="dr-icon" id="dri">🧵</div><div class="dr-title">We recommend</div>
+    <div class="dr-method" id="drm">Embroidery</div>
+    <div class="dr-why" id="drw">Thread stitched into fabric — permanent, premium, professional.</div>
+    <div class="dr-actions"><a href="/request-a-quote" class="btn-y btn-sm" id="drc">Get an Embroidery Quote →</a><button class="dr-reset" onclick="resetD()">Pick again</button></div>
+  </div>
+</div></section>
+
+<!-- 12. READY TO START -->
+<section class="ready-cta"><h2>Ready to Start Your Embroidery Order?</h2><p>12-piece minimum. Free digitizing. Free proof. Free shipping nationwide.</p><div class="ready-actions"><a href="/request-a-quote" class="btn-dk">Start My Embroidery Quote →</a><a href="tel:+12675385331" class="phone">(267) 538-5331</a></div></section>
+
+<!-- 13. FREE DIGITIZING -->
+<section class="digitize"><div class="inner digi-split">
+  <div class="digi-text"><span class="label label-t">Free Digitizing</span><h2>Don't Have a Stitch-Ready File?</h2><p>We convert your logo into a stitch file by hand — free with every order. Most competitors charge $30–50 for this.</p>
+    <ul class="digi-list"><li><span class="dl-dot">✓</span> Logo to stitch file (FREE)</li><li><span class="dl-dot">✓</span> Stitch count optimization</li><li><span class="dl-dot">✓</span> Color matching to Madeira thread</li><li><span class="dl-dot">✓</span> Placement mockup on garment</li><li><span class="dl-dot">✓</span> Original design creation</li><li><span class="dl-dot">✓</span> Multi-location setup</li></ul>
+    <a href="/request-a-quote" class="btn-y btn-sm">Upload Your Logo →</a>
+  </div>
+  <div class="digi-img">DARKO: Before/after — flat logo → stitched on polo</div>
+</div></section>
+
+<!-- 14. BLOG -->
+<section class="blog"><div class="inner">
+  <div class="blog-header"><div><span class="label label-t">From the Blog</span><h2>Embroidery Resources</h2></div><a href="/blog">View all posts →</a></div>
+  <div class="blog-grid">
+    <a href="/blog/embroidery-vs-screen-printing" class="blog-card"><div class="blog-card-img">Blog thumbnail</div><div class="blog-card-body"><div class="blog-tag">Guide</div><h3>Embroidery vs Screen Printing: Which Is Right for Your Order?</h3><p>A complete comparison of both methods — when to stitch and when to print.</p></div></a>
+    <a href="/blog/what-is-digitizing" class="blog-card"><div class="blog-card-img">Blog thumbnail</div><div class="blog-card-body"><div class="blog-tag">How It Works</div><h3>What Is Embroidery Digitizing? (And Why It Matters)</h3><p>How your logo gets converted into a stitch file and why hand-digitizing beats auto-trace.</p></div></a>
+    <a href="/blog/best-garments-for-embroidery" class="blog-card"><div class="blog-card-img">Blog thumbnail</div><div class="blog-card-body"><div class="blog-tag">Products</div><h3>Best Garments for Embroidery: Polos, Caps, Jackets & More</h3><p>Which fabrics and garment types produce the cleanest embroidery results.</p></div></a>
+  </div>
+</div></section>
+
+<!-- 15. FAQ -->
+<section class="faq" id="faq"><div class="inner">
+  <div class="faq-header"><span class="label label-t">FAQ</span><h2>Embroidery Questions — Answered</h2></div>
+  <div class="faq-list">
+    <div class="fq-item"><button class="fq-q">What's the difference between embroidery and printing?</button><div class="fq-a"><div class="fq-a-inner">Embroidery uses thread stitched into fabric — raised, textured, permanent. Printing uses ink. Embroidery is more durable and premium, ideal for uniforms and corporate wear. <a href="/services/screen-printing">Screen printing →</a> | <a href="/services/direct-to-garment-printing">DTG →</a></div></div></div>
+    <div class="fq-item"><button class="fq-q">Is embroidery good for t-shirts?</button><div class="fq-a"><div class="fq-a-inner">For small logos (left chest, sleeve) — yes. For large designs, printing is usually better because embroidery on thin cotton can pucker.</div></div></div>
+    <div class="fq-item"><button class="fq-q">Can you embroider small details?</button><div class="fq-a"><div class="fq-a-inner">Thread has physical limits. Very fine lines and text under 5pt may not stitch cleanly. Our digitizer optimizes your design before production.</div></div></div>
+    <div class="fq-item"><button class="fq-q">What garments work best?</button><div class="fq-a"><div class="fq-a-inner">Structured garments: polos, caps, quarter-zips, jackets, sweatshirts, beanies, workwear. Thicker fabric = cleaner stitch.</div></div></div>
+    <div class="fq-item"><button class="fq-q">Do you embroider jackets?</button><div class="fq-a"><div class="fq-a-inner">Yes — jackets, sweatshirts, quarter-zips, outerwear are among our most popular. Chest, back, and sleeve placements.</div></div></div>
+    <div class="fq-item"><button class="fq-q">What's the minimum order?</button><div class="fq-a"><div class="fq-a-inner">12 pieces per design. Volume discounts at 50+ pieces.</div></div></div>
+    <div class="fq-item"><button class="fq-q">How long does embroidery take?</button><div class="fq-a"><div class="fq-a-inner">10–14 business days from proof approval. Digitizing takes 1–3 days. Rush available.</div></div></div>
+    <div class="fq-item"><button class="fq-q">What does digitizing mean?</button><div class="fq-a"><div class="fq-a-inner">Converting your logo into a stitch file mapping every needle movement. We do it by hand. Included free — competitors charge $30–50.</div></div></div>
+    <div class="fq-item"><button class="fq-q">How much does embroidery cost?</button><div class="fq-a"><div class="fq-a-inner">Depends on stitch count, locations, garment type, and quantity. Thread color doesn't affect price.</div></div></div>
+    <div class="fq-item"><button class="fq-q">Do you ship nationwide?</button><div class="fq-a"><div class="fq-a-inner">Yes. Free shipping on all US orders. Based in Philadelphia with free local delivery.</div></div></div>
+  </div>
+</div></section>
+
+<!-- 16. PHILLY -->
+<section class="philly"><div class="inner philly-inner"><div class="philly-text"><h3>📍 Philadelphia's Custom Embroidery Shop</h3><p>920 E Hunting Park Ave. Free delivery: Fishtown · Center City · Northern Liberties · South Philly · Old City. <a href="/screen-printing-philadelphia">Screen Printing Philadelphia →</a></p></div></div></section>
+
+<script>
+// FAQ
+document.querySelectorAll('.fq-q').forEach(function(b){b.addEventListener('click',function(){var i=b.parentElement,o=i.classList.contains('open');document.querySelectorAll('.fq-item').forEach(function(x){x.classList.remove('open')});if(!o)i.classList.add('open')})});
+
+// Stitch methods
+function toggleM(card){var w=card.classList.contains('active');document.querySelectorAll('.m-card').forEach(function(c){c.classList.remove('active')});if(!w)card.classList.add('active')}
+
+// Dimensions
+var gData=[
+  {name:'T-Shirt',sub:'Front and back placements',img:'DARKO: T-shirt with zones',pl:[{name:'Left Chest',size:'3.5"',desc:'Most popular. Small logo, clean.',t:'22%',l:'55%',w:'22%',h:'18%'},{name:'Full Front',size:'11×10"',desc:'Large front design.',t:'25%',l:'22%',w:'56%',h:'35%'},{name:'Full Back',size:'16×12"',desc:'Maximum back. Team names.',t:'20%',l:'15%',w:'70%',h:'40%'}]},
+  {name:'Cap — Front',sub:'Front panel',img:'DARKO: Cap front',pl:[{name:'Front Panel',size:'6.5×2.5"',desc:'Standard cap front.',t:'30%',l:'20%',w:'60%',h:'25%'},{name:'Center',size:'4×2"',desc:'Compact centered.',t:'32%',l:'28%',w:'44%',h:'20%'}]},
+  {name:'Cap — Back',sub:'Back panel',img:'DARKO: Cap back',pl:[{name:'Back Panel',size:'4×1"',desc:'Text or URL.',t:'25%',l:'25%',w:'50%',h:'12%'},{name:'Strap Area',size:'1.5×2.5"',desc:'Small logo.',t:'55%',l:'30%',w:'40%',h:'18%'}]},
+  {name:'Hoodie',sub:'Front, back, sleeve',img:'DARKO: Hoodie zones',pl:[{name:'Left Chest',size:'3.5"',desc:'Above pocket.',t:'22%',l:'52%',w:'20%',h:'15%'},{name:'Full Front',size:'11×10"',desc:'Above pocket. ~10.5" max.',t:'22%',l:'18%',w:'64%',h:'30%'},{name:'Full Back',size:'16×12"',desc:'Maximum back.',t:'18%',l:'12%',w:'76%',h:'38%'},{name:'Sleeve',size:'3.5"',desc:'Upper arm.',t:'30%',l:'82%',w:'16%',h:'14%'}]},
+  {name:'Sweatpants',sub:'Hip and leg',img:'DARKO: Sweats',pl:[{name:'Hip',size:'3.5"',desc:'Left or right hip.',t:'15%',l:'55%',w:'25%',h:'15%'},{name:'Lower Leg',size:'3"',desc:'Shin area.',t:'65%',l:'30%',w:'20%',h:'12%'}]},
+  {name:'Tote Bag',sub:'Front panel',img:'DARKO: Tote',pl:[{name:'Center Front',size:'8×8"',desc:'Large centered.',t:'25%',l:'20%',w:'60%',h:'40%'},{name:'Lower Corner',size:'3"',desc:'Subtle.',t:'60%',l:'55%',w:'22%',h:'18%'}]},
+  {name:'Shorts',sub:'Hip and leg',img:'DARKO: Shorts',pl:[{name:'Left Leg',size:'6×6"',desc:'Side of leg.',t:'20%',l:'60%',w:'30%',h:'30%'},{name:'Waistband',size:'3"',desc:'Near waist.',t:'8%',l:'35%',w:'30%',h:'12%'}]}
+];
+function selG(idx){var g=gData[idx];document.querySelectorAll('.g-btn').forEach(function(b,i){b.classList.toggle('active',i===idx)});document.getElementById('gTitle').textContent=g.name;document.getElementById('gSub').textContent=g.sub;document.getElementById('gImgTxt').textContent=g.img;var img=document.getElementById('gImg');img.querySelectorAll('.hotspot').forEach(function(h){h.remove()});g.pl.forEach(function(p,i){var hs=document.createElement('div');hs.className='hotspot'+(i===0?' active':'');hs.style.cssText='top:'+p.t+';left:'+p.l+';width:'+p.w+';height:'+p.h;hs.onclick=function(){selPl(i)};hs.innerHTML='<div class="hotspot-ring"><span class="hotspot-label">'+p.size+'</span></div>';img.appendChild(hs)});var list=document.getElementById('plList');list.innerHTML='';g.pl.forEach(function(p,i){var it=document.createElement('div');it.className='pl-item'+(i===0?' active':'');it.onclick=function(){selPl(i)};it.innerHTML='<div class="pl-size">'+p.size+'</div><div class="pl-info"><h4>'+p.name+'</h4><p>'+p.desc+'</p></div>';list.appendChild(it)})}
+function selPl(idx){document.querySelectorAll('.hotspot').forEach(function(h,i){h.classList.toggle('active',i===idx)});document.querySelectorAll('.pl-item').forEach(function(p,i){p.classList.toggle('active',i===idx)})}
+selG(0);
+
+// Industries — auto-switch every 5s
+var indIdx=0,indTimer;
+function selInd(idx,manual){indIdx=idx;document.querySelectorAll('.ind-btn').forEach(function(b,i){b.classList.toggle('active',i===idx)});document.querySelectorAll('.ind-detail').forEach(function(d,i){d.classList.toggle('active',i===idx)});if(manual){clearInterval(indTimer);startIndTimer()}}
+function startIndTimer(){indTimer=setInterval(function(){indIdx=(indIdx+1)%6;selInd(indIdx,false)},5000)}
+startIndTimer();
+
+// Products filter
+function switchProd(btn,cat){document.querySelectorAll('.prod-tab').forEach(function(t){t.classList.remove('active')});btn.classList.add('active');document.querySelectorAll('.pg-card').forEach(function(c){c.style.display=(cat==='all'||c.dataset.cat===cat)?'block':'none'})}
+
+// Decision picker
+function pickM(m){var d={emb:{icon:'🧵',method:'Embroidery',why:'Thread stitched into fabric — permanent, premium, professional. The standard for polos, caps, jackets, and uniforms.',cta:'Get an Embroidery Quote →',link:'/request-a-quote'},sp:{icon:'🖨️',method:'Screen Printing',why:'Bold logos on bulk t-shirts at the lowest per-unit cost. Best for 50+ pieces with simple designs.',cta:'Learn About Screen Printing →',link:'/services/screen-printing'},dtg:{icon:'🎨',method:'DTG Printing',why:'Unlimited colors, no minimums. Photo-realistic prints with a soft feel. Perfect for detailed artwork and small runs.',cta:'Learn About DTG →',link:'/services/direct-to-garment-printing'}}[m];document.getElementById('decQ').style.display='none';var r=document.getElementById('decR');r.classList.add('show');document.getElementById('dri').textContent=d.icon;document.getElementById('drm').textContent=d.method;document.getElementById('drw').textContent=d.why;document.getElementById('drc').textContent=d.cta;document.getElementById('drc').href=d.link}
+function resetD(){document.getElementById('decQ').style.display='block';document.getElementById('decR').classList.remove('show')}
+</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What's the difference between embroidery and printing?","acceptedAnswer":{"@type":"Answer","text":"Embroidery uses thread stitched into fabric for a raised, permanent finish. Printing uses ink. Embroidery is more durable and premium."}},{"@type":"Question","name":"Is embroidery good for t-shirts?","acceptedAnswer":{"@type":"Answer","text":"For small logos yes. For large designs, printing is usually better."}},{"@type":"Question","name":"Can you embroider small details?","acceptedAnswer":{"@type":"Answer","text":"Thread has physical limits. Our digitizer optimizes designs for clean stitching."}},{"@type":"Question","name":"What garments work best for embroidery?","acceptedAnswer":{"@type":"Answer","text":"Polos, caps, quarter-zips, jackets, sweatshirts, beanies, and workwear."}},{"@type":"Question","name":"Do you embroider jackets?","acceptedAnswer":{"@type":"Answer","text":"Yes. Chest, back, and sleeve placements available."}},{"@type":"Question","name":"What's the minimum order?","acceptedAnswer":{"@type":"Answer","text":"12 pieces per design. Volume discounts at 50+ pieces."}},{"@type":"Question","name":"How long does embroidery take?","acceptedAnswer":{"@type":"Answer","text":"10-14 business days from proof approval. Rush available."}},{"@type":"Question","name":"What does digitizing mean?","acceptedAnswer":{"@type":"Answer","text":"Converting your logo into a stitch file. Included free with every order."}},{"@type":"Question","name":"How much does embroidery cost?","acceptedAnswer":{"@type":"Answer","text":"Depends on stitch count, locations, garment type, and quantity."}},{"@type":"Question","name":"Do you ship nationwide?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free shipping on all US orders."}}]}</script>
+</body>
+</html>

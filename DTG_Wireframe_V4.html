@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DTG Service Page V4 — Wireframe Flowchart</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#0a1a1a;color:#c8e6e6;font-family:'Segoe UI',system-ui,sans-serif;padding:40px 20px;line-height:1.5}
+  .page{max-width:900px;margin:0 auto}
+  .page-title{text-align:center;margin-bottom:48px}
+  .page-title h1{font-size:28px;font-weight:800;color:#5eeeba;margin-bottom:8px}
+  .page-title p{font-size:14px;color:#6a9e9e}
+  .page-title .url{font-size:13px;color:#3dd4a0;font-family:monospace;margin-top:4px}
+  .phase{margin:48px 0 20px;padding:10px 20px;background:linear-gradient(90deg,rgba(94,238,186,0.12) 0%,transparent 100%);border-left:4px solid #5eeeba;border-radius:0 8px 8px 0;font-size:18px;font-weight:800;color:#5eeeba;letter-spacing:1px}
+  .phase span{color:#6a9e9e;font-weight:400;font-size:14px;margin-left:12px}
+  .connector{display:flex;justify-content:center;padding:8px 0}
+  .conn-line{width:2px;height:32px;background:linear-gradient(to bottom,#2a5a5a,#3dd4a0);border-radius:1px}
+  .conn-arrow{width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid #3dd4a0;margin:0 auto}
+  .section-box{background:#0f2828;border:1px solid #1a4040;border-radius:12px;padding:20px 24px;margin-bottom:4px;position:relative}
+  .section-box.highlight{border-color:#5eeeba;box-shadow:0 0 20px rgba(94,238,186,0.08)}
+  .section-box.new-badge::before{content:'NEW';position:absolute;top:-10px;right:16px;background:#f5c800;color:#0a1a1a;font-size:10px;font-weight:800;padding:3px 10px;border-radius:100px;letter-spacing:1px}
+  .section-box.kept-badge::before{content:'KEPT & REDESIGNED';position:absolute;top:-10px;right:16px;background:#3dd4a0;color:#0a1a1a;font-size:9px;font-weight:800;padding:3px 10px;border-radius:100px;letter-spacing:.5px}
+  .section-box.merged-badge::before{content:'MERGED';position:absolute;top:-10px;right:16px;background:#a78bfa;color:#0a1a1a;font-size:10px;font-weight:800;padding:3px 10px;border-radius:100px;letter-spacing:1px}
+  .section-box.interactive-badge::before{content:'INTERACTIVE';position:absolute;top:-10px;right:16px;background:#f472b6;color:#0a1a1a;font-size:10px;font-weight:800;padding:3px 10px;border-radius:100px;letter-spacing:1px}
+  .s-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(94,238,186,0.15);color:#5eeeba;font-size:13px;font-weight:800;margin-right:10px;flex-shrink:0}
+  .s-header{display:flex;align-items:center;margin-bottom:10px}
+  .s-title{font-size:16px;font-weight:700;color:#e0f5f0}
+  .s-desc{font-size:13px;color:#6a9e9e;margin-bottom:12px;padding-left:38px}
+  .sub-grid{display:grid;gap:8px;padding-left:38px;margin-top:8px}
+  .sub-grid.cols-2{grid-template-columns:1fr 1fr}
+  .sub-grid.cols-3{grid-template-columns:1fr 1fr 1fr}
+  .sub-grid.cols-4{grid-template-columns:1fr 1fr 1fr 1fr}
+  .sub-grid.cols-5{grid-template-columns:repeat(5,1fr)}
+  .sub-box{background:#132e2e;border:1px solid #1a4040;border-radius:8px;padding:10px 12px;font-size:12px}
+  .sub-box.accent{border-color:#f5c800;background:rgba(245,200,0,0.05)}
+  .sub-box.dark{background:#0a1a1a;border-color:#1a4040}
+  .sub-box.purple{border-color:#a78bfa;background:rgba(167,139,250,0.06)}
+  .sub-box.pink{border-color:#f472b6;background:rgba(244,114,182,0.06)}
+  .sub-box h4{font-size:13px;font-weight:700;color:#c8e6e6;margin-bottom:3px}
+  .sub-box p{font-size:11px;color:#5a8888;line-height:1.4}
+  .sub-box .tag{display:inline-block;background:rgba(245,200,0,0.12);color:#f5c800;font-size:9px;font-weight:700;padding:2px 6px;border-radius:4px;margin-top:4px;text-transform:uppercase;letter-spacing:.5px}
+  .bullets{padding-left:38px;margin-top:8px}
+  .bullets li{font-size:12px;color:#6a9e9e;padding:3px 0;list-style:none;display:flex;align-items:flex-start;gap:6px}
+  .bullets li::before{content:'→';color:#3dd4a0;flex-shrink:0;font-weight:700}
+  .bullets li.check::before{content:'✓';color:#5eeeba}
+  .cta-row{display:flex;gap:8px;padding-left:38px;margin-top:10px;flex-wrap:wrap}
+  .cta-btn{font-size:11px;font-weight:700;padding:6px 14px;border-radius:100px}
+  .cta-primary{background:#f5c800;color:#0a1a1a}
+  .cta-secondary{background:transparent;color:#c8e6e6;border:1px solid #2a5a5a}
+  .cta-dark{background:#0a1a1a;color:#f5c800;border:1px solid #f5c800}
+  .note{margin:8px 0 0 38px;padding:8px 12px;background:rgba(245,200,0,0.06);border-left:3px solid #f5c800;border-radius:0 6px 6px 0;font-size:11px;color:#b8a850}
+  .note.seo{border-left-color:#e85555;background:rgba(232,85,85,0.06);color:#e88888}
+  .note.purple{border-left-color:#a78bfa;background:rgba(167,139,250,0.06);color:#c4b5fd}
+  .interaction{margin-top:48px;padding:24px;background:#0f2828;border:1px dashed #2a5a5a;border-radius:12px}
+  .interaction h3{font-size:16px;font-weight:700;color:#5eeeba;margin-bottom:16px}
+  .int-grid{display:grid;gap:0;align-items:center}
+  .int-grid.cols-7{grid-template-columns:1fr 40px 1fr 40px 1fr 40px 1fr}
+  .int-state{background:#132e2e;border:1px solid #1a4040;border-radius:8px;padding:12px;text-align:center}
+  .int-state h4{font-size:12px;font-weight:700;color:#c8e6e6;margin-bottom:4px}
+  .int-state p{font-size:10px;color:#5a8888;line-height:1.4}
+  .int-arrow{text-align:center;color:#3dd4a0;font-size:12px;font-weight:700}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,#1a4040,transparent);margin:8px 0}
+  /* Quiz flow diagram */
+  .quiz-flow{padding-left:38px;margin-top:12px}
+  .qf-step{display:flex;gap:12px;margin-bottom:8px;align-items:stretch}
+  .qf-line{width:2px;background:#1a4040;flex-shrink:0;margin-left:11px}
+  .qf-dot{width:24px;height:24px;border-radius:50%;background:rgba(244,114,182,0.15);border:2px solid #f472b6;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#f472b6;flex-shrink:0}
+  .qf-content{flex:1}
+  .qf-q{font-size:13px;font-weight:700;color:#e0f5f0;margin-bottom:4px}
+  .qf-opts{display:flex;gap:6px;flex-wrap:wrap}
+  .qf-opt{background:#132e2e;border:1px solid #1a4040;border-radius:6px;padding:4px 10px;font-size:10px;color:#6a9e9e}
+  .qf-results{margin-top:12px;padding-left:38px}
+  .qf-result-row{display:flex;gap:8px;margin-bottom:6px;align-items:center}
+  .qf-result-icon{font-size:16px;flex-shrink:0}
+  .qf-result-text{font-size:11px;color:#6a9e9e}
+  .qf-result-text strong{color:#c8e6e6}
+  @media(max-width:700px){
+    .sub-grid.cols-2,.sub-grid.cols-3,.sub-grid.cols-4,.sub-grid.cols-5{grid-template-columns:1fr}
+    .int-grid.cols-7{grid-template-columns:1fr;gap:8px}
+    .int-arrow{transform:rotate(90deg)}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="page-title">
+  <h1>DTG Service Page V4 — Wireframe Flowchart</h1>
+  <p>AIDA Funnel · 14 Sections (4 merged) · Interactive Quiz</p>
+  <div class="url">/services/direct-to-garment-printing</div>
+</div>
+
+<!-- ═══ A — ATTENTION ═══ -->
+<div class="phase">A — ATTENTION <span>Stop the scroll. Show the best work instantly.</span></div>
+
+<div class="section-box highlight">
+  <div class="s-header"><span class="s-num">1</span><span class="s-title">Hero — "Print any design. In every color."</span></div>
+  <div class="s-desc">Dark bg (#0E0E0E). Giant Syne typography. Pulsing dot eyebrow badge. Yellow ambient glow. Stats bar at bottom. Two pill CTAs.</div>
+  <div class="sub-grid cols-2">
+    <div class="sub-box"><h4>H1</h4><p>"Print any design." → "In every color." (yellow)</p></div>
+    <div class="sub-box"><h4>Sub</h4><p>DTG sprays artwork directly onto fabric — every gradient, detail, color. No screens. No per-color fees.</p></div>
+  </div>
+  <div class="sub-grid cols-5" style="margin-top:8px">
+    <div class="sub-box dark"><h4 style="color:#f5c800;font-size:10px">Unlimited</h4><p>Colors</p></div>
+    <div class="sub-box dark"><h4 style="color:#f5c800;font-size:10px">No Min</h4><p>Order</p></div>
+    <div class="sub-box dark"><h4 style="color:#f5c800;font-size:10px">10–14d</h4><p>Turnaround</p></div>
+    <div class="sub-box dark"><h4 style="color:#f5c800;font-size:10px">Free</h4><p>Shipping</p></div>
+    <div class="sub-box dark"><h4 style="color:#f5c800;font-size:10px">Free</h4><p>Art Review</p></div>
+  </div>
+  <div class="cta-row"><span class="cta-btn cta-primary">Get a Free Quote →</span><span class="cta-btn cta-secondary">Is DTG Right for Me? ↓</span></div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box kept-badge">
+  <div class="s-header"><span class="s-num">2</span><span class="s-title">Featured DTG Prints — Horizontal Scroll</span></div>
+  <div class="s-desc">Dark bg. 5 tall cards (4:5), gradient overlay captions, lightbox on click. The instant "wow" moment.</div>
+  <div class="sub-grid cols-5">
+    <div class="sub-box accent"><p>Streetwear tee</p></div>
+    <div class="sub-box accent"><p>Photo print</p></div>
+    <div class="sub-box accent"><p>Event shirts</p></div>
+    <div class="sub-box accent"><p>Dark garment</p></div>
+    <div class="sub-box accent"><p>Tote bag</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<!-- ═══ I — INTEREST ═══ -->
+<div class="phase">I — INTEREST <span>Educate. Build curiosity. Answer "what is DTG and why is it different?"</span></div>
+
+<div class="section-box merged-badge">
+  <div class="s-header"><span class="s-num">3</span><span class="s-title">What Is DTG & Why It's Different</span></div>
+  <div class="s-desc">Off-white bg. Two-column: headline + unified paragraph explaining what DTG is AND why it's different (one flowing block, not two sections). Counter numbers (∞, 0, 1) on the right with woven copy.</div>
+  <div class="note purple">MERGED: "Why DTG" + "What Is DTG" → single section. One paragraph covers the method (inkjet, water-based inks, absorbs into fibers) AND the differentiation (no screens, no per-color charges, any quantity).</div>
+  <div class="sub-grid cols-3" style="margin-top:8px">
+    <div class="sub-box"><h4 style="color:#f5c800;font-size:20px">∞</h4><p><strong>Unlimited Colors, Same Price</strong><br>Gradients, photos — one flat rate</p></div>
+    <div class="sub-box"><h4 style="color:#f5c800;font-size:20px">0</h4><p><strong>Zero Setup, Zero Waste</strong><br>No screens. Eco-friendly inks.</p></div>
+    <div class="sub-box"><h4 style="color:#f5c800;font-size:20px">1</h4><p><strong>Order Starts at One</strong><br>1 sample or 500 launch — no penalty</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box kept-badge">
+  <div class="s-header"><span class="s-num">4</span><span class="s-title">DTG Print Max Dimensions</span></div>
+  <div class="s-desc">White bg. Spec blocks left (16×20", 10.5"), garment images right.</div>
+  <div class="sub-grid cols-2">
+    <div class="sub-box accent"><h4>16×20"</h4><p>Front/back print area</p></div>
+    <div class="sub-box accent"><h4>10.5"</h4><p>Max above hoodie pocket</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box">
+  <div class="s-header"><span class="s-num">5</span><span class="s-title">How DTG Printing Works — 4 Steps</span></div>
+  <div class="s-desc">Off-white bg. Horizontal timeline, 96px yellow circles.</div>
+  <div class="sub-grid cols-4">
+    <div class="sub-box" style="text-align:center"><h4 style="color:#f5c800">01</h4><p>Pretreat</p></div>
+    <div class="sub-box" style="text-align:center"><h4 style="color:#f5c800">02</h4><p>Load & Align</p></div>
+    <div class="sub-box" style="text-align:center"><h4 style="color:#f5c800">03</h4><p>Print</p></div>
+    <div class="sub-box" style="text-align:center"><h4 style="color:#f5c800">04</h4><p>Heat Cure</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<!-- ═══ D — DESIRE ═══ -->
+<div class="phase">D — DESIRE <span>Show use cases, quality proof, products, reach.</span></div>
+
+<div class="section-box merged-badge">
+  <div class="s-header"><span class="s-num">6</span><span class="s-title">Built for Brands — Full-Color Prints That Perform</span></div>
+  <div class="s-desc">White bg. Two-column: unified copy (who uses it + quality promise woven together) + pill tags left, photo right. One paragraph, one message.</div>
+  <div class="note purple">MERGED: "Corporate Branding" + "Vibrant Prints" → single section. Copy weaves use cases (corporate, startups, events) with quality claims (rich blacks, smooth gradients, crisp lines) into one flowing narrative.</div>
+  <div class="sub-grid cols-3" style="margin-top:8px">
+    <div class="sub-box accent" style="text-align:center"><p>Corporate branding</p></div>
+    <div class="sub-box accent" style="text-align:center"><p>Employee uniforms</p></div>
+    <div class="sub-box accent" style="text-align:center"><p>Event apparel</p></div>
+    <div class="sub-box accent" style="text-align:center"><p>Startup merch</p></div>
+    <div class="sub-box accent" style="text-align:center"><p>Clothing brands</p></div>
+    <div class="sub-box accent" style="text-align:center"><p>Garment labels</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box">
+  <div class="s-header"><span class="s-num">7</span><span class="s-title">Top Blanks for DTG — Horizontal Scroll</span></div>
+  <div class="s-desc">Off-white bg. Product cards with badges. Snap scroll.</div>
+  <div class="sub-grid cols-5">
+    <div class="sub-box"><h4>Bella 3001C</h4><span class="tag">Popular</span></div>
+    <div class="sub-box"><h4>AS Colour</h4><span class="tag">Premium</span></div>
+    <div class="sub-box"><h4>Gildan H000</h4><span class="tag">Value</span></div>
+    <div class="sub-box"><h4>LA 1801GD</h4><span class="tag">Garment Dye</span></div>
+    <div class="sub-box"><h4>Next Level</h4><span class="tag">Soft</span></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box merged-badge">
+  <div class="s-header"><span class="s-num">8</span><span class="s-title">DTG Printing Anywhere in the U.S.</span></div>
+  <div class="s-desc">Yellow bg (#F5C800). Unified copy: nationwide reach + "near me" keyword + specific benefits (turnaround, direct rep, QC, free shipping) in one block. Photo right.</div>
+  <div class="note purple">MERGED: "Quick Turnaround Nationwide" + "DTG Near Me" → single yellow banner. "Near me" keyword woven naturally into the body: "Whether you're across the street in Philly or across the country..."</div>
+  <ul class="bullets">
+    <li class="check">10–14 day turnaround (rush available)</li>
+    <li class="check">Direct communication with your production rep</li>
+    <li class="check">Every print quality-checked before shipping</li>
+    <li class="check">Free shipping on every order, nationwide</li>
+  </ul>
+  <div class="cta-row"><span class="cta-btn cta-dark">Let's Print →</span></div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box">
+  <div class="s-header"><span class="s-num">9</span><span class="s-title">Artwork Help — "Don't Have a File?"</span></div>
+  <div class="s-desc">Dark bg. Two-column: copy + checks left, before/after visual right.</div>
+  <div class="sub-grid cols-2">
+    <div class="sub-box"><p>✓ Logo cleanup · ✓ Resolution upscale · ✓ Background removal · ✓ Color correction · ✓ Original design · ✓ File conversion</p></div>
+    <div class="sub-box dark" style="text-align:center"><p>[ Rough file ] → <span style="color:#f5c800">→</span> → [ Finished print ]</p></div>
+  </div>
+  <div class="cta-row"><span class="cta-btn cta-primary">Upload Your File →</span></div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<!-- ═══ A — ACTION ═══ -->
+<div class="phase">A — ACTION <span>Remove doubt. Interactive quiz. Price it. Close.</span></div>
+
+<div class="section-box interactive-badge">
+  <div class="s-header"><span class="s-num">10</span><span class="s-title">Which Method? — Interactive Quiz + 3 Method Cards</span></div>
+  <div class="s-desc">Off-white bg. Dark rounded quiz box with progress bar → 4 questions one at a time → result with recommended method → matching card highlights below. The 3 method cards are always visible as reference.</div>
+
+  <!-- Quiz flow diagram -->
+  <div class="quiz-flow">
+    <div class="qf-step">
+      <div class="qf-dot">1</div>
+      <div class="qf-content">
+        <div class="qf-q">How many pieces do you need?</div>
+        <div class="qf-opts"><span class="qf-opt">1–11 pcs</span><span class="qf-opt">12–50 pcs</span><span class="qf-opt">50+ pcs</span></div>
+      </div>
+    </div>
+    <div class="qf-step">
+      <div class="qf-dot">2</div>
+      <div class="qf-content">
+        <div class="qf-q">How many colors in your design?</div>
+        <div class="qf-opts"><span class="qf-opt">1–4 solid</span><span class="qf-opt">5+ / gradients / photos</span></div>
+      </div>
+    </div>
+    <div class="qf-step">
+      <div class="qf-dot">3</div>
+      <div class="qf-content">
+        <div class="qf-q">What type of garment?</div>
+        <div class="qf-opts"><span class="qf-opt">T-shirts / hoodies</span><span class="qf-opt">Polos / caps / jackets</span><span class="qf-opt">Mix</span></div>
+      </div>
+    </div>
+    <div class="qf-step">
+      <div class="qf-dot">4</div>
+      <div class="qf-content">
+        <div class="qf-q">What matters most?</div>
+        <div class="qf-opts"><span class="qf-opt">Design detail</span><span class="qf-opt">Lowest cost</span><span class="qf-opt">Premium durability</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Result routing -->
+  <div class="qf-results">
+    <p style="font-size:12px;color:#5a8888;margin-bottom:8px;font-weight:700">Result logic routes to:</p>
+    <div class="qf-result-row"><span class="qf-result-icon">🎨</span><span class="qf-result-text">5+ colors OR small qty OR detail priority → <strong style="color:#f5c800">DTG Printing</strong></span></div>
+    <div class="qf-result-row"><span class="qf-result-icon">🖨️</span><span class="qf-result-text">50+ pcs + 1–4 colors + price priority → <strong style="color:#3dd4a0">Screen Printing</strong></span></div>
+    <div class="qf-result-row"><span class="qf-result-icon">🧵</span><span class="qf-result-text">Polos/caps/jackets + durability priority → <strong style="color:#a78bfa">Embroidery</strong></span></div>
+  </div>
+
+  <div class="note">Result screen shows: icon + "We recommend..." + method name (big, yellow) + tailored "why" sentence + Get Quote CTA + "Start over" button. The matching method card below gets highlighted automatically.</div>
+
+  <!-- 3 cards below -->
+  <div class="sub-grid cols-3" style="margin-top:16px">
+    <div class="sub-box" style="background:#0a1a1a;border-color:#f5c800"><h4 style="color:#f5c800">DTG ★</h4><p>Unlimited colors · No min · Soft · 1–50 pcs</p><span class="tag">Highlights when quiz selects DTG</span></div>
+    <div class="sub-box"><h4>Screen Printing</h4><p>1–8 colors · 12pc min · Bulk · 100+ pcs</p></div>
+    <div class="sub-box"><h4>Embroidery</h4><p>Thread · 12pc min · Polos/caps · Premium</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box">
+  <div class="s-header"><span class="s-num">11</span><span class="s-title">DTG Pricing — Tier Cards</span></div>
+  <div class="s-desc">White bg. 3 tier cards. Middle = "SWEET SPOT" badge.</div>
+  <div class="sub-grid cols-3">
+    <div class="sub-box" style="text-align:center"><h4>Samples</h4><p>1–11 pcs · Quote</p></div>
+    <div class="sub-box accent" style="text-align:center"><h4>Small Runs ★</h4><p>12–50 pcs · Quote</p><span class="tag">Sweet Spot</span></div>
+    <div class="sub-box" style="text-align:center"><h4>Larger</h4><p>50+ pcs · Consider SP</p></div>
+  </div>
+  <div class="cta-row"><span class="cta-btn cta-primary">Get My Exact DTG Quote →</span></div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box">
+  <div class="s-header"><span class="s-num">12</span><span class="s-title">FAQ — Split Sidebar, 10 Questions</span></div>
+  <div class="s-desc">Off-white bg. Sidebar title left, accordion right. FAQPage JSON-LD schema.</div>
+  <div class="sub-grid cols-2">
+    <div class="sub-box dark"><h4>Sidebar</h4><p>"DTG Questions — Answered"</p></div>
+    <div class="sub-box"><h4>10 Qs</h4><p>What is DTG? · Best for? · vs SP? · Photos? · Fabrics? · Min? · How long? · Fade? · Cost? · Ship?</p></div>
+  </div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box">
+  <div class="s-header"><span class="s-num">13</span><span class="s-title">Philadelphia Local Band</span></div>
+  <div class="s-desc">Warm gray. Reusable component. "Screen Printing Philadelphia →" anchor.</div>
+  <div class="note seo">Anchor text "Screen Printing Philadelphia" → /screen-printing-philadelphia. NOT a heading.</div>
+</div>
+
+<div class="connector"><div class="conn-line"></div></div><div class="connector" style="padding:0"><div class="conn-arrow"></div></div>
+
+<div class="section-box highlight">
+  <div class="s-header"><span class="s-num">14</span><span class="s-title">Final CTA — Yellow Banner</span></div>
+  <div class="s-desc">Yellow bg. "Ready to Start Your DTG Order?" + quote button + phone.</div>
+  <div class="cta-row"><span class="cta-btn cta-dark">Start My Free Quote →</span><span style="font-size:12px;color:#c8e6e6;padding:6px 0">📞 (267) 538-5331</span></div>
+</div>
+
+<div class="divider" style="margin-top:32px"></div>
+
+<!-- INTERACTION: Quiz flow detail -->
+<div class="interaction">
+  <h3>How the Interactive Quiz Works</h3>
+  <div class="sub-grid cols-4" style="padding-left:0">
+    <div class="sub-box pink" style="text-align:center">
+      <h4>Step 1</h4>
+      <p>User sees question in dark rounded box. Picks an answer. Progress bar fills 25%.</p>
+    </div>
+    <div class="sub-box pink" style="text-align:center">
+      <h4>Steps 2–4</h4>
+      <p>Next question fades in. Previous disappears. Bar fills to 50%, 75%, 100%.</p>
+    </div>
+    <div class="sub-box pink" style="text-align:center">
+      <h4>Result</h4>
+      <p>Big icon + method name (yellow) + tailored "why" sentence + Get Quote CTA.</p>
+    </div>
+    <div class="sub-box pink" style="text-align:center">
+      <h4>Card Highlight</h4>
+      <p>The matching method card below scrolls into view with active border. "Start over" resets.</p>
+    </div>
+  </div>
+</div>
+
+<!-- AIDA SUMMARY -->
+<div class="interaction" style="margin-top:16px">
+  <h3>AIDA Conversion Flow — 14 Sections</h3>
+  <div class="int-grid cols-7">
+    <div class="int-state" style="border-color:#5eeeba"><h4 style="color:#5eeeba">ATTENTION</h4><p>Hero + Featured<br><strong>1–2</strong></p></div>
+    <div class="int-arrow">→</div>
+    <div class="int-state" style="border-color:#3dd4a0"><h4 style="color:#3dd4a0">INTEREST</h4><p>What+Why · Dims · Process<br><strong>3–5</strong></p></div>
+    <div class="int-arrow">→</div>
+    <div class="int-state" style="border-color:#f5c800"><h4 style="color:#f5c800">DESIRE</h4><p>Brands · Products · USA · Art<br><strong>6–9</strong></p></div>
+    <div class="int-arrow">→</div>
+    <div class="int-state" style="border-color:#f472b6"><h4 style="color:#f472b6">ACTION</h4><p>Quiz · Price · FAQ · CTA<br><strong>10–14</strong></p></div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
